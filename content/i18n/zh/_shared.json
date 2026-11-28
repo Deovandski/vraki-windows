@@ -31,6 +31,10 @@
   "en": "Language",
   "t": "语言"
  },
+ "8f26c6520d61": {
+  "en": "Loading",
+  "t": "加载中"
+ },
  "b5608ea73b86": {
   "en": "Stats for nerds",
   "t": "详细统计信息"
@@ -42,6 +46,10 @@
  "c7f73bb54d92": {
   "en": "Settings",
   "t": "设置"
+ },
+ "d29f9d420fd0": {
+  "en": "Please wait a sec<span class=\"pixel-loader__dots\" aria-hidden=\"true\"><i>.</i><i>.</i><i>.</i></span>",
+  "t": "请稍等一下<span class=\"pixel-loader__dots\" aria-hidden=\"true\"><i>.</i><i>.</i><i>.</i></span>"
  },
  "d36880a182c5": {
   "en": "Want a language added?",

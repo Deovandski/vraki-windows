@@ -20,6 +20,7 @@
   <link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
   <link rel="stylesheet" href="site.css">
   <link rel="stylesheet" href="install-app.css">
+  <link rel="stylesheet" href="pixel-loader.css">
   <script data-shared="head">
     // Shared by every page: tools/i18n.mjs copies this script (and the header, Settings and footer) from index.html
     // into the other pages at build time. data-root is the way back to the site's root, data-page this page's folder.
@@ -56,6 +57,16 @@
   <link rel="preload" href="fonts/VrakiHusbandOutWorldSeries-Rg.woff2" as="font" type="font/woff2" crossorigin>
 </head>
 <body>
+  <!-- Pixel loader (#15): covers the page until its scripts and fonts are ready. pixel-loader.js shows and lifts it. -->
+  <div class="pixel-loader i18n-shared" role="status" aria-label="Loading" data-pixel-loader data-sprite="peeta" data-llms-skip data-shared="loader">
+    <div class="pixel-loader__stage">
+      <p class="pixel-loader__bubble">Please wait a sec<span class="pixel-loader__dots" aria-hidden="true"><i>.</i><i>.</i><i>.</i></span></p>
+      <svg class="pixel-loader__sprite" aria-hidden="true"></svg>
+      <span class="pixel-loader__shadow" aria-hidden="true"></span>
+    </div>
+  </div>
+  <script src="pixel-sprites.js"></script>
+  <script src="pixel-loader.js"></script>
   <div class="wrap">
     <header class="top" data-shared="header">
       <a class="brand" href="./" translate="no"><img src="icon.png" alt="" width="30" height="30">Vraki Language</a>
