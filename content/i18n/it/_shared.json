@@ -31,6 +31,10 @@
   "en": "Language",
   "t": "Lingua"
  },
+ "8f26c6520d61": {
+  "en": "Loading",
+  "t": "Caricamento"
+ },
  "b5608ea73b86": {
   "en": "Stats for nerds",
   "t": "Statistiche per nerd"
@@ -42,6 +46,10 @@
  "c7f73bb54d92": {
   "en": "Settings",
   "t": "Impostazioni"
+ },
+ "d29f9d420fd0": {
+  "en": "Please wait a sec<span class=\"pixel-loader__dots\" aria-hidden=\"true\"><i>.</i><i>.</i><i>.</i></span>",
+  "t": "Aspetta un attimo<span class=\"pixel-loader__dots\" aria-hidden=\"true\"><i>.</i><i>.</i><i>.</i></span>"
  },
  "d36880a182c5": {
   "en": "Want a language added?",

@@ -15,6 +15,11 @@ for (const page of ['index.html', 'debug/index.html', ...langs.flatMap((l) => [`
   assert.match(html, /class="settings-close" value="close" aria-label="[^"]+"/, `${page}: Settings has the × close button`);
   assert.doesNotMatch(html, /<button value="close">/, `${page}: no Done button`);
   assert.match(html, /class="debug-btn" href="(\.\.\/)?debug\/"/, `${page}: Settings has the DEBUG button, staying in the language`);
+  // Pixel loader (#15): first thing in <body>, with its sprite and script, and its words translated.
+  assert.match(html, /<body[^>]*>\s*(<!--[^]*?-->\s*)?<div class="pixel-loader[^"]*" role="status" aria-label="[^"]+" data-pixel-loader(="")? data-sprite="peeta"/, `${page}: the pixel loader comes first in <body>`);
+  assert.match(html, /<script src="(\.\.\/)*pixel-sprites\.js"><\/script>\s*<script src="(\.\.\/)*pixel-loader\.js"><\/script>/, `${page}: the loader's scripts follow it`);
+  assert.match(html, /<link rel="stylesheet" href="(\.\.\/)*pixel-loader\.css">/, `${page}: the loader's stylesheet is linked`);
+  if (page.includes('/') && !page.startsWith('debug/')) assert.doesNotMatch(html, /pixel-loader__bubble">Please wait a sec/, `${page}: the loader's bubble is translated`);
 }
 for (const page of ['debug/index.html', ...langs.map((l) => `${l}/debug/index.html`)]) {
   const html = read(page);

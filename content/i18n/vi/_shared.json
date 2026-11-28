@@ -31,6 +31,10 @@
   "en": "Language",
   "t": "Ngôn ngữ"
  },
+ "8f26c6520d61": {
+  "en": "Loading",
+  "t": "Đang tải"
+ },
  "b5608ea73b86": {
   "en": "Stats for nerds",
   "t": "Thống kê cho dân kỹ thuật"
@@ -42,6 +46,10 @@
  "c7f73bb54d92": {
   "en": "Settings",
   "t": "Cài đặt"
+ },
+ "d29f9d420fd0": {
+  "en": "Please wait a sec<span class=\"pixel-loader__dots\" aria-hidden=\"true\"><i>.</i><i>.</i><i>.</i></span>",
+  "t": "Chờ một chút nhé<span class=\"pixel-loader__dots\" aria-hidden=\"true\"><i>.</i><i>.</i><i>.</i></span>"
  },
  "d36880a182c5": {
   "en": "Want a language added?",

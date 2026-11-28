@@ -14,11 +14,15 @@
   <link rel="apple-touch-icon" href="../icons/apple-touch-icon.png">
   <link rel="stylesheet" href="../site.css">
   <link rel="stylesheet" href="../install-app.css">
+  <link rel="stylesheet" href="../pixel-loader.css">
   <link rel="stylesheet" href="../terminal-screen.css">
-  <!-- Filled in by tools/i18n.mjs build from index.html (one source for the head script, header, Settings and footer). -->
+  <!-- Filled in by tools/i18n.mjs build from index.html (one source for the head script, loader, header, Settings and footer). -->
   <script data-shared="head"></script>
 </head>
 <body class="page-terminal">
+  <div data-shared="loader"></div>
+  <script src="../pixel-sprites.js"></script>
+  <script src="../pixel-loader.js"></script>
   <!-- "Stats for nerds" (#12, from Deovandski-repo-template#19): Settings › DEBUG opens this page. A terminal types out
        what the build and the browser know. Build facts come from stats.json (tools/stats.mjs, after the build); the rest is
        read in the browser by debug.js, which writes every line, fills it in, then starts the typing. Nothing is saved or

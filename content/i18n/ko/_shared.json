@@ -31,6 +31,10 @@
   "en": "Language",
   "t": "언어"
  },
+ "8f26c6520d61": {
+  "en": "Loading",
+  "t": "불러오는 중"
+ },
  "b5608ea73b86": {
   "en": "Stats for nerds",
   "t": "전문가용 통계"
@@ -42,6 +46,10 @@
  "c7f73bb54d92": {
   "en": "Settings",
   "t": "설정"
+ },
+ "d29f9d420fd0": {
+  "en": "Please wait a sec<span class=\"pixel-loader__dots\" aria-hidden=\"true\"><i>.</i><i>.</i><i>.</i></span>",
+  "t": "잠깐만 기다려 줘<span class=\"pixel-loader__dots\" aria-hidden=\"true\"><i>.</i><i>.</i><i>.</i></span>"
  },
  "d36880a182c5": {
   "en": "Want a language added?",
