@@ -146,19 +146,39 @@ const dirOf = (page) => page.slice(0, page.lastIndexOf('/') + 1);
 let homeDoc = null;
 function loadSource(page) {
   const html = fs.readFileSync(path.join(SRC, page), 'utf8');
-  if (page === 'index.html' || !html.includes('data-shared')) return html;
-  homeDoc ||= parseHTML(fs.readFileSync(path.join(SRC, 'index.html'), 'utf8')).document;
+  if (!html.includes('data-shared') && !html.includes('data-copy-from')) return html;
   const { document } = parseHTML(html);
-  const up = '../'.repeat(depthOf(page));
-  for (const slot of [...document.querySelectorAll('[data-shared]')]) {
-    const name = slot.getAttribute('data-shared');
-    const from = homeDoc.querySelector(`[data-shared="${name}"]`);
-    if (!from) throw new Error(`${page}: index.html has no data-shared="${name}"`);
-    const copy = from.cloneNode(true);
-    copy.setAttribute('data-rebase', up);
-    slot.replaceWith(copy);
+  if (page !== 'index.html') {
+    homeDoc ||= parseHTML(fs.readFileSync(path.join(SRC, 'index.html'), 'utf8')).document;
+    const up = '../'.repeat(depthOf(page));
+    for (const slot of [...document.querySelectorAll('[data-shared]')]) {
+      const name = slot.getAttribute('data-shared');
+      const from = homeDoc.querySelector(`[data-shared="${name}"]`);
+      if (!from) throw new Error(`${page}: index.html has no data-shared="${name}"`);
+      const copy = from.cloneNode(true);
+      copy.setAttribute('data-rebase', up);
+      slot.replaceWith(copy);
+    }
   }
+  fillCopies(document, page);
   return document.toString();
+}
+
+/**
+ * One source for markup a page shows twice (#19): an element with data-copy-from="<selector>" gets the inner HTML of
+ * the nearest element matching that selector (looking out from it, ancestor by ancestor). The header menu writes its
+ * links once, in the row (.navmenu__row), and its phone drop-down (.navmenu__list) is filled from it here, before
+ * translation, so both copies have the same English and the same stored translations.
+ */
+function fillCopies(document, page) {
+  for (const el of [...document.querySelectorAll('[data-copy-from]')]) {
+    const sel = el.getAttribute('data-copy-from');
+    let from = null;
+    for (let a = el.parentElement; a && !from; a = a.parentElement) from = [...a.querySelectorAll(sel)].find((x) => x !== el && !el.contains(x)) || null;
+    if (!from) throw new Error(`${page}: nothing matches data-copy-from="${sel}"`);
+    el.innerHTML = from.innerHTML;
+    el.removeAttribute('data-copy-from');
+  }
 }
 
 /** Move the relative links of copied shared blocks (data-rebase="../") to work from the page's folder. */

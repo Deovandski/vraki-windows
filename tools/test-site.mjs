@@ -19,6 +19,17 @@ for (const page of ['index.html', 'debug/index.html', ...langs.flatMap((l) => [`
   assert.match(html, /<body[^>]*>\s*(<!--[^]*?-->\s*)?<div class="pixel-loader[^"]*" role="status" aria-label="[^"]+" data-pixel-loader(="")? data-sprite="peeta"/, `${page}: the pixel loader comes first in <body>`);
   assert.match(html, /<script src="(\.\.\/)*pixel-sprites\.js"><\/script>\s*<script src="(\.\.\/)*pixel-loader\.js"><\/script>/, `${page}: the loader's scripts follow it`);
   assert.match(html, /<link rel="stylesheet" href="(\.\.\/)*pixel-loader\.css">/, `${page}: the loader's stylesheet is linked`);
+  // The menu (#19): a row and a drop-down with the same links, the script and stylesheet, and nothing hidden on phones.
+  assert.match(html, /<nav class="navmenu" aria-label="[^"]+" data-navmenu(="")?>\s*<ul class="navmenu__row">/, `${page}: the header has the menu's row`);
+  assert.match(html, /<details class="navmenu__drop">\s*<summary><span class="navmenu__here">[^<]+<\/span>/, `${page}: the menu has its phone drop-down`);
+  const rowLinks = html.match(/<ul class="navmenu__row">([^]*?)<\/ul>/)[1].match(/href="[^"]+"/g);
+  const listLinks = html.match(/<ul class="navmenu__list">([^]*?)<\/ul>/)[1].match(/href="[^"]+"/g);
+  assert.deepEqual(listLinks, rowLinks, `${page}: the drop-down has every link the row has`);
+  assert.doesNotMatch(html, /<[a-z][^>]*\sdata-copy-from=/, `${page}: the build filled every data-copy-from`);
+  assert.doesNotMatch(html, /hide-sm/, `${page}: no links hidden on phones`);
+  assert.match(html, /<script src="(\.\.\/)*nav-menu\.js" defer><\/script>/, `${page}: the menu's script`);
+  assert.match(html, /<link rel="stylesheet" href="(\.\.\/)*nav-menu\.css">/, `${page}: the menu's stylesheet`);
+  if (page.includes('/') && !page.startsWith('debug/')) assert.doesNotMatch(html, /<summary[^>]*lang="en"|navmenu__here"[^>]*lang="en"/, `${page}: the menu button is translated (not left in English)`);
   if (page.includes('/') && !page.startsWith('debug/')) assert.doesNotMatch(html, /pixel-loader__bubble">Please wait a sec/, `${page}: the loader's bubble is translated`);
 }
 for (const page of ['debug/index.html', ...langs.map((l) => `${l}/debug/index.html`)]) {

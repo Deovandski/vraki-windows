@@ -1,0 +1,143 @@
+/*
+ * Nav menu (#19): a site's main menu. A row of links on wide screens; on phones (640px and narrower) one button showing
+ * the current page (or "Menu") with a ▾, which drops down every link as a list with 44px rows. Built on <details>, so it
+ * opens and closes without JavaScript; nav-menu.js only closes it on Esc, a press outside, and when a link is followed.
+ *
+ * Ported from the Deovandski site's NavMenu.astro (Deovandski/Deovandski#402; the cross-site standard is
+ * Deovandski/Deovandski-repo-template#23). Usage and options are at the top of nav-menu.js.
+ *
+ * Theming (CSS custom properties): --nav-accent (the current page and the open button), --nav-on-accent, --nav-text,
+ * --nav-muted, --nav-hover, --nav-surface (the drop-down's background), --nav-line, --nav-font.
+ * The list starts at the button's start edge: the left in English, the right in Arabic.
+ */
+.navmenu {
+  --_accent: var(--nav-accent, #39c5bb);
+  --_on-accent: var(--nav-on-accent, #070b1f);
+  --_text: var(--nav-text, #e6edf3);
+  --_muted: var(--nav-muted, #bec8d1);
+  --_hover: var(--nav-hover, rgba(57, 197, 187, 0.12));
+  --_surface: var(--nav-surface, #0e1636);
+  --_line: var(--nav-line, rgba(57, 197, 187, 0.35));
+  --_font: var(--nav-font, inherit);
+  position: relative;
+  font-family: var(--_font);
+}
+.navmenu ul {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+.navmenu a {
+  display: block;
+  border-radius: 999px;
+  font-weight: 500;
+  color: var(--_muted);
+  text-decoration: none;
+}
+.navmenu a:hover {
+  color: var(--_text);
+  background: var(--_hover);
+}
+.navmenu a[aria-current='page'] {
+  color: var(--_on-accent);
+  background: var(--_accent);
+}
+.navmenu a:focus-visible,
+.navmenu summary:focus-visible {
+  outline: 2px solid var(--_text);
+  outline-offset: 2px;
+}
+
+/* Wide screens: the row. */
+.navmenu__row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.25rem;
+}
+.navmenu__row a {
+  padding: 0.4rem 0.8rem;
+}
+/* display: none (not moved off screen), so screen readers and the Tab key skip the copy that isn't showing. */
+.navmenu__drop {
+  display: none;
+}
+
+/* Phones: one button and a drop-down. */
+@media (max-width: 640px) {
+  .navmenu__row {
+    display: none;
+  }
+  .navmenu__drop {
+    display: block;
+  }
+  .navmenu summary {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.4rem;
+    max-width: 100%;
+    min-height: 2.4rem;
+    padding: 0.3rem 0.9rem;
+    border: 1px solid var(--_line);
+    border-radius: 999px;
+    color: var(--_text);
+    font-weight: 500;
+    cursor: pointer;
+    list-style: none;
+    user-select: none;
+  }
+  .navmenu summary::-webkit-details-marker {
+    display: none;
+  }
+  .navmenu__here {
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+  }
+  .navmenu__caret {
+    transition: rotate 0.15s;
+  }
+  .navmenu__drop[open] summary {
+    color: var(--_on-accent);
+    background: var(--_accent);
+    border-color: var(--_accent);
+  }
+  .navmenu__drop[open] .navmenu__caret {
+    rotate: 180deg;
+  }
+  .navmenu__list {
+    position: absolute;
+    top: calc(100% + 0.5rem);
+    inset-inline-start: 0;
+    z-index: 30;
+    min-width: 13rem;
+    max-width: calc(100vw - 2rem);
+    padding: 0.4rem;
+    display: grid;
+    gap: 0.15rem;
+    border: 1px solid var(--_line);
+    border-radius: 14px;
+    background: var(--_surface);
+    box-shadow: 0 12px 32px rgba(0, 0, 0, 0.5);
+  }
+  .navmenu__list a {
+    padding: 0.7rem 1rem; /* a 44px tap target */
+    border-radius: 10px;
+    font-size: 1rem;
+  }
+}
+@media (max-width: 640px) and (prefers-reduced-motion: no-preference) {
+  .navmenu__drop[open] .navmenu__list {
+    animation: navmenu-in 0.16s ease-out;
+  }
+  @keyframes navmenu-in {
+    from {
+      opacity: 0;
+      translate: 0 -6px;
+    }
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .navmenu__caret {
+    transition: none;
+  }
+}
