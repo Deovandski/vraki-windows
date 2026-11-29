@@ -37,6 +37,12 @@ If a piece of UI could be useful twice, in this repo or in another of Deovandski
 - **Look before you build:** check the reusable components here and in the other repos first. The same rule is in Deovandski/Deovandski (`src/components/reusable/`: `SplitFlap`, a split-flap board, and `LedClock`, an LED countdown), Deovandski-repo-template, HusbandOutWorld, vraki-windows and Vraki-West-March-Campaign-D-D. Copy and adapt an existing component instead of starting over, and note where it came from.
 - **Extract when you touch it:** when you change one-off UI that fits this rule, pull it out into a reusable component in the same PR.
 
+## Header menu
+The header's menu is `site/nav-menu.js` + `site/nav-menu.css` (#19, from the Deovandski site's `NavMenu.astro`; the standard for every site is Deovandski-repo-template#23): a row of links over 640px, and on phones one button saying "Menu" with a ▾ that drops down every link. It's a `<details>`, so it works without JavaScript.
+- **Links live once, in the row** (`.navmenu__row`) of the header in `index.html`. The drop-down (`.navmenu__list data-copy-from=".navmenu__row"`) is filled from it by the build (`fillCopies()` in `tools/i18n.mjs`, the same for any `data-copy-from`), so both copies share their translations; `tools/test-site.mjs` checks they match. Never hide a link on phones.
+- The hidden copy is `display: none`, so screen readers and the Tab key skip it. No scroll or resize listeners: the CSS breakpoint does the switch.
+- On this site the row keeps the plain underlined links and the drop-down lines up with the button's far edge (`site.css`), because the button sits mid-header.
+
 ## Website settings
 The gear (top right) opens Settings: Language, "Want a language added?" (links to #2), Text size, App (the Install app button, `site/install-app.js`) and Stats for nerds (the DEBUG button, which opens `debug/`). The × at the top right closes it (a `value="close"` button in the `method="dialog"` form), and so does Esc. Its code is `site/settings.js`, shared by every page. Choices are saved in `localStorage` under `vraki-site` (`lang`, `size`); PRIVACY.md and the site's Privacy section say so. Text size scales every font size through the `--scale` CSS variable (17px = 1), so new CSS font sizes should be written as `calc(Npx * var(--scale))`.
 

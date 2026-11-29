@@ -51,11 +51,28 @@ a:hover { text-decoration-thickness: 2px; }
 .vraki { font-family: "Vraki", monospace; font-weight: normal; letter-spacing: 0; }
 
 /* ---------- Top bar ---------- */
-.top { display: flex; align-items: center; justify-content: space-between; padding: 20px 0; gap: 16px; }
+.top { display: flex; align-items: center; padding: 20px 0; gap: 18px; }
 .brand { display: flex; align-items: center; gap: 10px; font-weight: 700; text-decoration: none; line-height: 1.2; white-space: nowrap; }
 .brand img { width: 30px; height: 30px; border-radius: 6px; }
-.top-end { display: flex; align-items: center; gap: 18px; }
-.top nav { display: flex; gap: 22px; font-size: 15px; flex-wrap: wrap; justify-content: flex-end; }
+/* The menu (nav-menu.css, #19): plain underlined links in a row over 640px, as before; a drop-down on phones. */
+.top .navmenu {
+  margin-inline-start: auto; font-size: 15px;
+  --nav-accent: var(--glyph); --nav-on-accent: var(--night); --nav-text: var(--ink); --nav-muted: var(--ink);
+  --nav-hover: color-mix(in srgb, var(--glyph) 16%, transparent); --nav-surface: var(--paper); --nav-line: var(--rule);
+}
+.top .navmenu__row { gap: 22px; justify-content: flex-end; }
+.top .navmenu__row a {
+  padding: 0; border-radius: 0; font-weight: inherit; color: inherit; background: none;
+  text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: 3px;
+}
+.top .navmenu__row a:hover { text-decoration-thickness: 2px; }
+@media (max-width: 640px) {
+  .top .navmenu { margin-inline-start: 0; }
+  .top .gear { margin-inline-start: auto; }
+  /* The button sits mid-header here, so the list lines up with its far edge (right in English, left in Arabic)
+     and stays on screen; starting at its near edge it ran off the side at 390px. */
+  .top .navmenu__list { inset-inline-start: auto; inset-inline-end: 0; }
+}
 
 /* ---------- Hero: dot-grid paper at night ---------- */
 .hero {
@@ -321,8 +338,7 @@ html[dir="rtl"] th, html[dir="rtl"] td { text-align: right; padding: 11px 0 11px
 }
 @media (max-width: 520px) {
   .wrap { padding: 0 14px; }
-  .top nav a.hide-sm { display: none; }
-  .top-end { gap: 12px; }
+  .top { gap: 12px; }
   .gear { width: 32px; height: 32px; }
   .notice { grid-template-columns: 1fr; }
 }
