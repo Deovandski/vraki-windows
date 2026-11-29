@@ -336,3 +336,6 @@ html[dir="rtl"] th, html[dir="rtl"] td { text-align: right; padding: 11px 0 11px
 
 /* Pixel loader (#15, pixel-loader.css): the cover is the page's night colour. */
 .pixel-loader { --loader-bg: var(--night); }
+
+/* Project cards (project-cards.css): the site's own colours. */
+.project-cards { --cards-accent: var(--glyph); --cards-ink: var(--night); --cards-bg: var(--mint); --cards-muted: var(--ink-soft); }

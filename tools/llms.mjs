@@ -81,6 +81,8 @@ export function toMarkdown(html, pageUrl) {
     let n = 0;
     for (const li of el.children) {
       if (li.tagName !== 'LI' || skipped(li) || li.hasAttribute('data-llms-skip')) continue;
+      // A card (an item holding headings or paragraphs, like project-cards): written as its own heading and paragraphs.
+      if (!depth && li.querySelector('h1, h2, h3, h4, h5, h6, p')) { if (out.at(-1) !== '') out.push(''); block(li); continue; }
       n++;
       const own = [...li.childNodes].filter((c) => !(c.nodeType === 1 && ['UL', 'OL'].includes(c.tagName)));
       const text = clean(own.map(inline).join(''));

@@ -21,6 +21,7 @@
   <link rel="stylesheet" href="site.css">
   <link rel="stylesheet" href="install-app.css">
   <link rel="stylesheet" href="pixel-loader.css">
+  <link rel="stylesheet" href="project-cards.css">
   <script data-shared="head">
     // Shared by every page: tools/i18n.mjs copies this script (and the header, Settings and footer) from index.html
     // into the other pages at build time. data-root is the way back to the site's root, data-page this page's folder.
@@ -248,6 +249,21 @@
             <figcaption>The hand-drawn reference sheet (v2) the font was built from.</figcaption>
           </figure>
         </div>
+
+        <!-- A card sending people to the Vraki Writing Practice on husbandoutworld.com's Playground (?open=w opens it).
+             Its title and explainer are the Playground's own words. Styles: project-cards.css (from the Deovandski site). -->
+        <ul class="project-cards project-cards--row" aria-label="Practise writing Vraki">
+          <li class="project-cards__card">
+            <a class="project-cards__shot" href="https://www.husbandoutworld.com/playground/?open=w" tabindex="-1" aria-hidden="true">
+              <img src="media/vraki-writing-practice.webp" alt="" width="1200" height="749" loading="lazy">
+            </a>
+            <div class="project-cards__body">
+              <h3 class="project-cards__title">Vraki Writing Practice</h3>
+              <p class="project-cards__text">Write <a href="https://www.husbandoutworld.com/lore/language/#alphabet">Vraki</a> by hand and get rated. Each letter is one continuous line, left to right through its dots, and upper case letters get their circles after the character is finished. Trace the guide, or try it from memory.</p>
+              <p class="project-cards__links"><a class="project-cards__link is-main" href="https://www.husbandoutworld.com/playground/?open=w">Try it on the #HusbandOutWorld Playground</a></p>
+            </div>
+          </li>
+        </ul>
 
         <h3 style="margin-top:34px">Get the typeface</h3>
         <ul class="plain">

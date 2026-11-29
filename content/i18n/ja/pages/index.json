@@ -119,6 +119,10 @@
   "en": "This is the app's own conversion code, ported line by line to JavaScript and checked against output captured from the 2017 app. Pick a conversion type, press Translate, and flip the arrows to convert back. Everything runs in your browser.",
   "t": "これはアプリ自身の変換コードを 1 行ずつ JavaScript に移植し、2017 年のアプリから取った出力と照らし合わせて確かめたものです。変換タイプを選んで「翻訳」を押し、矢印を切り替えると元に戻せます。すべてブラウザ内で動きます。"
  },
+ "3edb66618d2f": {
+  "en": "Practise writing Vraki",
+  "t": "ヴラキ文字を書く練習"
+ },
  "40b1a4d1811f": {
   "en": "Try the 2017 converter",
   "t": "2017 年のコンバーターを試す"
@@ -211,6 +215,10 @@
   "en": "Changes",
   "t": "変更点"
  },
+ "8e2026534a16": {
+  "en": "Vraki Writing Practice",
+  "t": "ヴラキ文字の書き取り練習"
+ },
  "90731c7fa707": {
   "en": "Get it from Microsoft Store",
   "t": "Microsoft Store で入手"
@@ -271,6 +279,10 @@
   "en": "(upper case). Lower case is the same without the circle markers.",
   "t": "（大文字）。小文字は同じ形で、丸印がありません。"
  },
+ "aabda4a02d7f": {
+  "en": "Try it on the #HusbandOutWorld Playground",
+  "t": "#HusbandOutWorld の遊び場でやってみよう"
+ },
  "ab1b95aa4094": {
   "en": "The hand-drawn reference sheet (v2) the font was built from.",
   "t": "このフォントの元になった手描きの参考シート（v2）。"
@@ -326,6 +338,10 @@
  "c697bb6ff5e2": {
   "en": "Shift Vowels By",
   "t": "母音のシフト量"
+ },
+ "c6b321b20d91": {
+  "en": "Write <a href=\"https://www.husbandoutworld.com/lore/language/#alphabet\">Vraki</a> by hand and get rated. Each letter is one continuous line, left to right through its dots, and upper case letters get their circles after the character is finished. Trace the guide, or try it from memory.",
+  "t": "<a href=\"https://www.husbandoutworld.com/lore/language/#alphabet\">ヴラキ</a>文字を手で書いて採点してもらおう。どの文字も一本の続いた線で、左から右へ点を順に通る。大文字の丸は文字を書き終えてから描く。お手本をなぞっても、記憶だけで書いてもいい。"
  },
  "ccd62e5d37a0": {
   "en": "To install it, open this page in Chrome, Edge or Samsung Internet. On iPhone or iPad: Share, then Add to Home Screen.",

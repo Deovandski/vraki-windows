@@ -119,6 +119,10 @@
   "en": "This is the app's own conversion code, ported line by line to JavaScript and checked against output captured from the 2017 app. Pick a conversion type, press Translate, and flip the arrows to convert back. Everything runs in your browser.",
   "t": "Este es el propio código de conversión de la app, portado línea a línea a JavaScript y comprobado con resultados capturados de la app de 2017. Elige un tipo de conversión, pulsa Traducir y cambia las flechas para volver a convertir. Todo se ejecuta en tu navegador."
  },
+ "3edb66618d2f": {
+  "en": "Practise writing Vraki",
+  "t": "Practica la escritura Vraki"
+ },
  "40b1a4d1811f": {
   "en": "Try the 2017 converter",
   "t": "Prueba el conversor de 2017"
@@ -211,6 +215,10 @@
   "en": "Changes",
   "t": "Cambios"
  },
+ "8e2026534a16": {
+  "en": "Vraki Writing Practice",
+  "t": "Práctica de escritura vraki"
+ },
  "90731c7fa707": {
   "en": "Get it from Microsoft Store",
   "t": "Consíguela en Microsoft Store"
@@ -271,6 +279,10 @@
   "en": "(upper case). Lower case is the same without the circle markers.",
   "t": "(mayúscula). La minúscula es igual, sin los círculos."
  },
+ "aabda4a02d7f": {
+  "en": "Try it on the #HusbandOutWorld Playground",
+  "t": "Pruébalo en la Zona de juegos de #HusbandOutWorld"
+ },
  "ab1b95aa4094": {
   "en": "The hand-drawn reference sheet (v2) the font was built from.",
   "t": "La hoja de referencia dibujada a mano (v2) a partir de la cual se hizo la fuente."
@@ -326,6 +338,10 @@
  "c697bb6ff5e2": {
   "en": "Shift Vowels By",
   "t": "Desplazar vocales"
+ },
+ "c6b321b20d91": {
+  "en": "Write <a href=\"https://www.husbandoutworld.com/lore/language/#alphabet\">Vraki</a> by hand and get rated. Each letter is one continuous line, left to right through its dots, and upper case letters get their circles after the character is finished. Trace the guide, or try it from memory.",
+  "t": "Escribe <a href=\"https://www.husbandoutworld.com/lore/language/#alphabet\">vraki</a> a mano y recibe una nota. Cada letra es una sola línea continua, de izquierda a derecha por sus puntos en orden, y las mayúsculas llevan sus círculos después de terminar el carácter. Calca la guía o pruébalo de memoria."
  },
  "ccd62e5d37a0": {
   "en": "To install it, open this page in Chrome, Edge or Samsung Internet. On iPhone or iPad: Share, then Add to Home Screen.",
