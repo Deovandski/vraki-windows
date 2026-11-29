@@ -119,6 +119,10 @@
   "en": "This is the app's own conversion code, ported line by line to JavaScript and checked against output captured from the 2017 app. Pick a conversion type, press Translate, and flip the arrows to convert back. Everything runs in your browser.",
   "t": "Ini adalah kode konversi milik aplikasi itu sendiri, dipindahkan baris demi baris ke JavaScript dan dicocokkan dengan keluaran yang direkam dari aplikasi 2017. Pilih jenis konversi, tekan Terjemahkan, lalu balik arah panah untuk mengonversi kembali. Semuanya berjalan di peramban Anda."
  },
+ "3edb66618d2f": {
+  "en": "Practise writing Vraki",
+  "t": "Berlatih menulis Vraki"
+ },
  "40b1a4d1811f": {
   "en": "Try the 2017 converter",
   "t": "Coba pengonversi 2017"
@@ -211,6 +215,10 @@
   "en": "Changes",
   "t": "Perubahan"
  },
+ "8e2026534a16": {
+  "en": "Vraki Writing Practice",
+  "t": "Latihan Menulis Vraki"
+ },
  "90731c7fa707": {
   "en": "Get it from Microsoft Store",
   "t": "Dapatkan di Microsoft Store"
@@ -271,6 +279,10 @@
   "en": "(upper case). Lower case is the same without the circle markers.",
   "t": "(huruf besar). Huruf kecilnya sama, hanya tanpa penanda lingkaran."
  },
+ "aabda4a02d7f": {
+  "en": "Try it on the #HusbandOutWorld Playground",
+  "t": "Coba di Taman Bermain #HusbandOutWorld"
+ },
  "ab1b95aa4094": {
   "en": "The hand-drawn reference sheet (v2) the font was built from.",
   "t": "Lembar referensi gambar tangan (v2) yang menjadi dasar fon ini."
@@ -326,6 +338,10 @@
  "c697bb6ff5e2": {
   "en": "Shift Vowels By",
   "t": "Geser Vokal Sebanyak"
+ },
+ "c6b321b20d91": {
+  "en": "Write <a href=\"https://www.husbandoutworld.com/lore/language/#alphabet\">Vraki</a> by hand and get rated. Each letter is one continuous line, left to right through its dots, and upper case letters get their circles after the character is finished. Trace the guide, or try it from memory.",
+  "t": "Tulis <a href=\"https://www.husbandoutworld.com/lore/language/#alphabet\">Vraki</a> dengan tangan dan dapatkan nilai. Setiap huruf adalah satu garis bersambung, dari kiri ke kanan melewati titik-titiknya berurutan, dan huruf kapital mendapat lingkarannya setelah karakter selesai. Ikuti panduan, atau coba dari ingatan."
  },
  "ccd62e5d37a0": {
   "en": "To install it, open this page in Chrome, Edge or Samsung Internet. On iPhone or iPad: Share, then Add to Home Screen.",

@@ -119,6 +119,10 @@
   "en": "This is the app's own conversion code, ported line by line to JavaScript and checked against output captured from the 2017 app. Pick a conversion type, press Translate, and flip the arrows to convert back. Everything runs in your browser.",
   "t": "Este é o próprio código de conversão do app, portado linha por linha para JavaScript e conferido com saídas capturadas do app de 2017. Escolha um tipo de conversão, aperte Traduzir e inverta as setas para converter de volta. Tudo roda no seu navegador."
  },
+ "3edb66618d2f": {
+  "en": "Practise writing Vraki",
+  "t": "Pratique a escrita Vraki"
+ },
  "40b1a4d1811f": {
   "en": "Try the 2017 converter",
   "t": "Experimente o conversor de 2017"
@@ -211,6 +215,10 @@
   "en": "Changes",
   "t": "Mudanças"
  },
+ "8e2026534a16": {
+  "en": "Vraki Writing Practice",
+  "t": "Treino de escrita vraki"
+ },
  "90731c7fa707": {
   "en": "Get it from Microsoft Store",
   "t": "Baixar na Microsoft Store"
@@ -271,6 +279,10 @@
   "en": "(upper case). Lower case is the same without the circle markers.",
   "t": "(maiúscula). A minúscula é igual, sem os marcadores em círculo."
  },
+ "aabda4a02d7f": {
+  "en": "Try it on the #HusbandOutWorld Playground",
+  "t": "Experimente no Parquinho do #HusbandOutWorld"
+ },
  "ab1b95aa4094": {
   "en": "The hand-drawn reference sheet (v2) the font was built from.",
   "t": "A folha de referência desenhada à mão (v2) a partir da qual a fonte foi feita."
@@ -326,6 +338,10 @@
  "c697bb6ff5e2": {
   "en": "Shift Vowels By",
   "t": "Deslocar Vogais em"
+ },
+ "c6b321b20d91": {
+  "en": "Write <a href=\"https://www.husbandoutworld.com/lore/language/#alphabet\">Vraki</a> by hand and get rated. Each letter is one continuous line, left to right through its dots, and upper case letters get their circles after the character is finished. Trace the guide, or try it from memory.",
+  "t": "Escreva <a href=\"https://www.husbandoutworld.com/lore/language/#alphabet\">vraki</a> à mão e receba uma nota. Cada letra é uma única linha contínua, da esquerda para a direita passando pelos pontos em ordem, e as maiúsculas ganham seus círculos depois que o caractere termina. Siga o modelo ou tente de memória."
  },
  "ccd62e5d37a0": {
   "en": "To install it, open this page in Chrome, Edge or Samsung Internet. On iPhone or iPad: Share, then Add to Home Screen.",

@@ -119,6 +119,10 @@
   "en": "This is the app's own conversion code, ported line by line to JavaScript and checked against output captured from the 2017 app. Pick a conversion type, press Translate, and flip the arrows to convert back. Everything runs in your browser.",
   "t": "Đây là chính mã chuyển đổi của ứng dụng, được chuyển từng dòng sang JavaScript và đối chiếu với kết quả lấy từ ứng dụng năm 2017. Chọn kiểu chuyển đổi, bấm Dịch, rồi đảo mũi tên để chuyển ngược lại. Mọi thứ chạy trong trình duyệt của bạn."
  },
+ "3edb66618d2f": {
+  "en": "Practise writing Vraki",
+  "t": "Luyện viết chữ Vraki"
+ },
  "40b1a4d1811f": {
   "en": "Try the 2017 converter",
   "t": "Dùng thử bộ chuyển đổi năm 2017"
@@ -211,6 +215,10 @@
   "en": "Changes",
   "t": "Thay đổi"
  },
+ "8e2026534a16": {
+  "en": "Vraki Writing Practice",
+  "t": "Luyện viết chữ Vraki"
+ },
  "90731c7fa707": {
   "en": "Get it from Microsoft Store",
   "t": "Tải từ Microsoft Store"
@@ -271,6 +279,10 @@
   "en": "(upper case). Lower case is the same without the circle markers.",
   "t": "(chữ hoa). Chữ thường giống hệt, chỉ không có vòng tròn đánh dấu."
  },
+ "aabda4a02d7f": {
+  "en": "Try it on the #HusbandOutWorld Playground",
+  "t": "Thử ngay ở Sân chơi #HusbandOutWorld"
+ },
  "ab1b95aa4094": {
   "en": "The hand-drawn reference sheet (v2) the font was built from.",
   "t": "Bảng tham chiếu vẽ tay (v2) mà phông chữ được dựng từ đó."
@@ -326,6 +338,10 @@
  "c697bb6ff5e2": {
   "en": "Shift Vowels By",
   "t": "Dịch chuyển nguyên âm"
+ },
+ "c6b321b20d91": {
+  "en": "Write <a href=\"https://www.husbandoutworld.com/lore/language/#alphabet\">Vraki</a> by hand and get rated. Each letter is one continuous line, left to right through its dots, and upper case letters get their circles after the character is finished. Trace the guide, or try it from memory.",
+  "t": "Tự tay viết chữ <a href=\"https://www.husbandoutworld.com/lore/language/#alphabet\">Vraki</a> và được chấm điểm. Mỗi chữ là một nét liền, đi từ trái sang phải qua các chấm theo thứ tự, và chữ hoa được vẽ vòng tròn sau khi viết xong ký tự. Tô theo mẫu, hoặc thử viết theo trí nhớ."
  },
  "ccd62e5d37a0": {
   "en": "To install it, open this page in Chrome, Edge or Samsung Internet. On iPhone or iPad: Share, then Add to Home Screen.",

@@ -331,6 +331,7 @@ function cmdBuild(args) {
       ] },
       { heading: 'Related', links: [
         { label: 'Vraki Language & Font (HusbandOutWorld World Lore)', url: 'https://www.husbandoutworld.com/lore/language/', note: 'the language in the series\' lore' },
+        { label: 'Vraki Writing Practice (HusbandOutWorld Playground)', url: 'https://www.husbandoutworld.com/playground/?open=w', note: 'write Vraki by hand in the browser and get rated' },
         { label: '#HusbandOutWorld', url: 'https://www.husbandoutworld.com/llms.txt', note: 'the light novel series, with its own llms.txt' },
         { label: 'Vraki West March Campaign', url: 'https://deovandski.github.io/Vraki-West-March-Campaign-D-D/', note: 'a D&D 5e campaign set in the same world' },
         { label: "Deovandski's Blog", url: 'https://deovandski.github.io/Deovandski/llms.txt', note: 'the author, with his own llms.txt' },

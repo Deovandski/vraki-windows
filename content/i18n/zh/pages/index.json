@@ -119,6 +119,10 @@
   "en": "This is the app's own conversion code, ported line by line to JavaScript and checked against output captured from the 2017 app. Pick a conversion type, press Translate, and flip the arrows to convert back. Everything runs in your browser.",
   "t": "这是应用自己的转换代码，逐行移植到 JavaScript，并与从 2017 年应用中截取的输出逐一核对。选择一种转换类型，按下“翻译”，再切换箭头就能转换回来。一切都在你的浏览器中运行。"
  },
+ "3edb66618d2f": {
+  "en": "Practise writing Vraki",
+  "t": "练习书写弗拉基文字"
+ },
  "40b1a4d1811f": {
   "en": "Try the 2017 converter",
   "t": "试用 2017 年的转换器"
@@ -211,6 +215,10 @@
   "en": "Changes",
   "t": "更改"
  },
+ "8e2026534a16": {
+  "en": "Vraki Writing Practice",
+  "t": "弗拉基文字书写练习"
+ },
  "90731c7fa707": {
   "en": "Get it from Microsoft Store",
   "t": "从 Microsoft Store 获取"
@@ -271,6 +279,10 @@
   "en": "(upper case). Lower case is the same without the circle markers.",
   "t": "（大写）。小写形状相同，只是没有圆圈标记。"
  },
+ "aabda4a02d7f": {
+  "en": "Try it on the #HusbandOutWorld Playground",
+  "t": "去 #HusbandOutWorld 游乐场试试"
+ },
  "ab1b95aa4094": {
   "en": "The hand-drawn reference sheet (v2) the font was built from.",
   "t": "这款字体所依据的手绘参考表（v2）。"
@@ -326,6 +338,10 @@
  "c697bb6ff5e2": {
   "en": "Shift Vowels By",
   "t": "元音移位量"
+ },
+ "c6b321b20d91": {
+  "en": "Write <a href=\"https://www.husbandoutworld.com/lore/language/#alphabet\">Vraki</a> by hand and get rated. Each letter is one continuous line, left to right through its dots, and upper case letters get their circles after the character is finished. Trace the guide, or try it from memory.",
+  "t": "亲手书写<a href=\"https://www.husbandoutworld.com/lore/language/#alphabet\">弗拉基</a>文字并获得评分。每个字母都是一条连续的线，从左到右依次穿过它的点；大写字母要在写完字母之后再画上圆圈。可以描着参考写，也可以凭记忆写。"
  },
  "ccd62e5d37a0": {
   "en": "To install it, open this page in Chrome, Edge or Samsung Internet. On iPhone or iPad: Share, then Add to Home Screen.",

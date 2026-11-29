@@ -119,6 +119,10 @@
   "en": "This is the app's own conversion code, ported line by line to JavaScript and checked against output captured from the 2017 app. Pick a conversion type, press Translate, and flip the arrows to convert back. Everything runs in your browser.",
   "t": "앱의 변환 코드를 한 줄씩 JavaScript로 옮기고, 2017년 앱에서 얻은 출력과 대조해 확인했습니다. 변환 유형을 고르고 '번역'을 누른 다음, 화살표를 바꾸면 되돌릴 수 있습니다. 모든 것이 브라우저에서 실행됩니다."
  },
+ "3edb66618d2f": {
+  "en": "Practise writing Vraki",
+  "t": "브라키 글씨 쓰기 연습"
+ },
  "40b1a4d1811f": {
   "en": "Try the 2017 converter",
   "t": "2017년 변환기 체험하기"
@@ -211,6 +215,10 @@
   "en": "Changes",
   "t": "변경 사항"
  },
+ "8e2026534a16": {
+  "en": "Vraki Writing Practice",
+  "t": "브라키 글씨 쓰기 연습"
+ },
  "90731c7fa707": {
   "en": "Get it from Microsoft Store",
   "t": "Microsoft Store에서 받기"
@@ -271,6 +279,10 @@
   "en": "(upper case). Lower case is the same without the circle markers.",
   "t": "(대문자). 소문자는 같은 모양에서 동그라미 표시만 없습니다."
  },
+ "aabda4a02d7f": {
+  "en": "Try it on the #HusbandOutWorld Playground",
+  "t": "#HusbandOutWorld 놀이터에서 해 보세요"
+ },
  "ab1b95aa4094": {
   "en": "The hand-drawn reference sheet (v2) the font was built from.",
   "t": "폰트의 바탕이 된 손그림 참고 시트(v2)."
@@ -326,6 +338,10 @@
  "c697bb6ff5e2": {
   "en": "Shift Vowels By",
   "t": "모음 밀기 값"
+ },
+ "c6b321b20d91": {
+  "en": "Write <a href=\"https://www.husbandoutworld.com/lore/language/#alphabet\">Vraki</a> by hand and get rated. Each letter is one continuous line, left to right through its dots, and upper case letters get their circles after the character is finished. Trace the guide, or try it from memory.",
+  "t": "<a href=\"https://www.husbandoutworld.com/lore/language/#alphabet\">브라키</a> 글씨를 손으로 써 보고 평가를 받아 보세요. 모든 글자는 이어진 한 줄로, 왼쪽에서 오른쪽으로 점을 차례로 지나가요. 대문자의 동그라미는 글자를 다 쓴 다음에 그려요. 가이드를 따라 쓰거나 기억만으로 써 보세요."
  },
  "ccd62e5d37a0": {
   "en": "To install it, open this page in Chrome, Edge or Samsung Internet. On iPhone or iPad: Share, then Add to Home Screen.",

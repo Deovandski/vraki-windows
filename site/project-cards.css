@@ -1,0 +1,109 @@
+/*
+ * Project cards: a grid of cards, each with a screenshot (or a plain panel), a title (with an optional date line), a
+ * short explainer and link buttons. Ported from the Deovandski site's ProjectCards.astro (Deovandski/Deovandski#294),
+ * as plain HTML and this stylesheet: it needs no script. First used here to send people to the Vraki Writing Practice
+ * on husbandoutworld.com.
+ *
+ *   <ul class="project-cards" aria-label="What the list is called">
+ *     <li class="project-cards__card">
+ *       <a class="project-cards__shot" href="https://…" tabindex="-1" aria-hidden="true">
+ *         <img src="media/shot.webp" alt="" width="1200" height="750" loading="lazy">
+ *       </a>
+ *       <div class="project-cards__body">
+ *         <h3 class="project-cards__title">Title <span class="project-cards__date">Spring 2014</span></h3>
+ *         <p class="project-cards__text">A short explainer.</p>
+ *         <p class="project-cards__links">
+ *           <a class="project-cards__link is-main" href="https://…">Main link</a>
+ *           <a class="project-cards__link" href="https://…">Another link</a>
+ *         </p>
+ *       </div>
+ *     </li>
+ *   </ul>
+ *
+ * Options:
+ *   .project-cards--row          each card lays its picture beside its words (one card a row), stacking on phones.
+ *                                Not in the original; added here because a single card in the grid sat in a narrow column.
+ *   .project-cards__shot         a link to the same place as the main button (tabindex="-1", aria-hidden, alt=""), or a
+ *                                <div> with an <img alt="…"> when the picture should be read out. Without a picture, put
+ *                                <span class="project-cards__placeholder">Title</span> in it.
+ *   .project-cards__link.is-main the filled button; the rest are outlined.
+ *
+ * Theming (CSS custom properties): --cards-accent (#39c5bb), --cards-ink (text on the filled button, #07040d),
+ * --cards-border, --cards-bg, --cards-text, --cards-muted, --cards-shot-bg. Font sizes follow the site's --scale.
+ * Accessible: real links with visible focus; the picture link is skipped by keyboard and screen readers (the button
+ * goes to the same place). Nothing moves, so there's nothing for prefers-reduced-motion to calm.
+ */
+.project-cards {
+  --_accent: var(--cards-accent, #39c5bb);
+  list-style: none;
+  margin: 1.25rem 0 0;
+  padding: 0;
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(min(100%, 17rem), 1fr));
+  gap: 1rem;
+}
+.project-cards__card {
+  display: flex;
+  flex-direction: column;
+  margin: 0;
+  border-radius: 16px;
+  overflow: hidden;
+  border: 1px solid var(--cards-border, color-mix(in srgb, var(--_accent) 35%, transparent));
+  background: var(--cards-bg, rgba(255, 255, 255, 0.04));
+  color: var(--cards-text, inherit);
+}
+.project-cards__shot {
+  display: block;
+  aspect-ratio: 16 / 10;
+  background: var(--cards-shot-bg, #05060a);
+  border-bottom: 1px solid var(--cards-border, color-mix(in srgb, var(--_accent) 25%, transparent));
+}
+.project-cards__shot img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: top center;
+}
+.project-cards__placeholder {
+  display: grid;
+  place-items: center;
+  height: 100%;
+  padding: 1rem;
+  font-weight: 800;
+  font-size: 1.3em;
+  text-align: center;
+  color: var(--_accent);
+  background: radial-gradient(circle at 30% 20%, color-mix(in srgb, var(--_accent) 25%, transparent), transparent 70%);
+}
+.project-cards__body { display: flex; flex-direction: column; gap: 0.5rem; padding: 0.9rem 1rem 1rem; flex: 1; }
+.project-cards__title { margin: 0; font-size: calc(19px * var(--scale, 1)); line-height: 1.25; }
+.project-cards__date { display: block; margin-top: 0.2rem; font-size: 0.78em; font-weight: 600; color: var(--_accent); }
+.project-cards__text { margin: 0; color: var(--cards-muted, inherit); flex: 1; }
+.project-cards__links { display: flex; flex-wrap: wrap; gap: 0.5rem; margin: 0.25rem 0 0; }
+.project-cards__link {
+  display: inline-block;
+  padding: 0.4rem 0.9rem;
+  border-radius: 999px;
+  border: 1px solid var(--_accent);
+  color: var(--_accent);
+  font-weight: 700;
+  text-decoration: none;
+}
+.project-cards__link.is-main { background: var(--_accent); color: var(--cards-ink, #07040d); }
+.project-cards__link:hover { filter: brightness(1.1); }
+.project-cards__link:focus-visible { outline: 2px solid var(--_accent); outline-offset: 2px; }
+
+/* One card a row: the picture beside the words, from 640px up. */
+.project-cards--row { grid-template-columns: 1fr; }
+@media (min-width: 640px) {
+  .project-cards--row .project-cards__card { flex-direction: row; }
+  .project-cards--row .project-cards__shot {
+    flex: 0 0 min(46%, 26rem);
+    align-self: center;
+    border-bottom: 0;
+    border-inline-end: 1px solid var(--cards-border, color-mix(in srgb, var(--_accent) 25%, transparent));
+  }
+  .project-cards--row .project-cards__body { justify-content: center; padding: 1.1rem 1.25rem; }
+  .project-cards--row .project-cards__text { flex: 0 1 auto; }
+}

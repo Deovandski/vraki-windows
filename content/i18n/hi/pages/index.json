@@ -119,6 +119,10 @@
   "en": "This is the app's own conversion code, ported line by line to JavaScript and checked against output captured from the 2017 app. Pick a conversion type, press Translate, and flip the arrows to convert back. Everything runs in your browser.",
   "t": "यह ऐप का अपना कन्वर्ज़न कोड है, जिसे लाइन-दर-लाइन JavaScript में पोर्ट किया गया और 2017 के ऐप से लिए गए आउटपुट से मिलाकर जाँचा गया। कोई कन्वर्ज़न प्रकार चुनें, अनुवाद दबाएँ, और वापस बदलने के लिए तीर पलटें। सब कुछ आपके ब्राउज़र में चलता है।"
  },
+ "3edb66618d2f": {
+  "en": "Practise writing Vraki",
+  "t": "व्राकी लिखने का अभ्यास"
+ },
  "40b1a4d1811f": {
   "en": "Try the 2017 converter",
   "t": "2017 का कन्वर्टर आज़माएँ"
@@ -211,6 +215,10 @@
   "en": "Changes",
   "t": "बदलाव"
  },
+ "8e2026534a16": {
+  "en": "Vraki Writing Practice",
+  "t": "व्राकी लिखने का अभ्यास"
+ },
  "90731c7fa707": {
   "en": "Get it from Microsoft Store",
   "t": "Microsoft Store से पाएँ"
@@ -271,6 +279,10 @@
   "en": "(upper case). Lower case is the same without the circle markers.",
   "t": "(बड़ा अक्षर)। छोटा अक्षर वैसा ही है, बस वृत्त के निशानों के बिना।"
  },
+ "aabda4a02d7f": {
+  "en": "Try it on the #HusbandOutWorld Playground",
+  "t": "#HusbandOutWorld के खेल के मैदान में आज़माओ"
+ },
  "ab1b95aa4094": {
   "en": "The hand-drawn reference sheet (v2) the font was built from.",
   "t": "हाथ से बनी संदर्भ शीट (v2) जिससे फ़ॉन्ट बनाया गया।"
@@ -326,6 +338,10 @@
  "c697bb6ff5e2": {
   "en": "Shift Vowels By",
   "t": "स्वरों को इतना खिसकाएँ"
+ },
+ "c6b321b20d91": {
+  "en": "Write <a href=\"https://www.husbandoutworld.com/lore/language/#alphabet\">Vraki</a> by hand and get rated. Each letter is one continuous line, left to right through its dots, and upper case letters get their circles after the character is finished. Trace the guide, or try it from memory.",
+  "t": "<a href=\"https://www.husbandoutworld.com/lore/language/#alphabet\">व्राकी</a> हाथ से लिखो और अंक पाओ। हर अक्षर एक लगातार रेखा है, जो बाएँ से दाएँ अपने बिंदुओं से क्रम से गुज़रती है, और बड़े अक्षरों के गोले अक्षर पूरा होने के बाद बनते हैं। नमूने पर लिखो, या याद से कोशिश करो।"
  },
  "ccd62e5d37a0": {
   "en": "To install it, open this page in Chrome, Edge or Samsung Internet. On iPhone or iPad: Share, then Add to Home Screen.",
