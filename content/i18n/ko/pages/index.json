@@ -67,6 +67,10 @@
   "en": "Get the typeface",
   "t": "서체 받기"
  },
+ "1e50990fb8a1": {
+  "en": "Link copied. Paste it anywhere.",
+  "t": "링크를 복사했습니다. 어디에든 붙여 넣으세요."
+ },
  "1f17ac3c6c0d": {
   "en": "Video from May 2017: the Vraki Language app running beside Visual Studio, switching settings and translating text",
   "t": "2017년 5월 영상: Visual Studio 옆에서 실행 중인 Vraki Language 앱이 설정을 바꾸고 텍스트를 번역하는 모습"
@@ -114,6 +118,10 @@
  "31b28abf4e09": {
   "en": "One glyph per English letter",
   "t": "영어 한 글자에 글리프 하나"
+ },
+ "354e6608d593": {
+  "en": "<strong>Written in one continuous line.</strong> By hand, each letter enters on the left at mid-height, runs through its dots in order and goes straight on into the next letter without lifting the pen, until the writing moves to the next line.",
+  "t": "<strong>한 줄로 이어 씁니다.</strong> 손으로 쓸 때 각 글자는 왼쪽 가운데 높이에서 들어와 점들을 순서대로 지나고, 펜을 떼지 않고 바로 다음 글자로 이어집니다. 다음 줄로 넘어갈 때까지 계속됩니다."
  },
  "3855931425eb": {
   "en": "This is the app's own conversion code, ported line by line to JavaScript and checked against output captured from the 2017 app. Pick a conversion type, press Translate, and flip the arrows to convert back. Everything runs in your browser.",
@@ -311,6 +319,10 @@
   "en": "A Text panel, a Vraki panel, a direction switch and a Settings pane full of toggles. Recorded while it was being built in May 2017.",
   "t": "텍스트 패널, 브라키 패널, 방향 스위치, 그리고 토글이 가득한 설정 창. 2017년 5월 개발 중에 녹화했습니다."
  },
+ "b892a535fda7": {
+  "en": "<strong>Circles last.</strong> The circle markers of an upper case letter are always drawn after the character is finished, never while passing its dots. The whole alphabet is in <a href=\"https://www.husbandoutworld.com/lore/language/#alphabet\">World Lore › Vraki Language &amp; Font › Alphabet</a>.",
+  "t": "<strong>동그라미는 마지막에.</strong> 대문자의 동그라미 표시는 항상 글자를 다 쓴 뒤에 그리며, 점을 지나는 도중에는 절대 그리지 않습니다. 전체 알파벳은 <a href=\"https://www.husbandoutworld.com/lore/language/#alphabet\">세계관 › 브라키 언어와 폰트 › 알파벳</a>에 있습니다."
+ },
  "bcf7b1111733": {
   "en": "Opens on Paulin 14th, 1039 A.G. (After Ganyrami, the Vraki calendar's count from the year Ganyrami fell), when Harry is summoned out of our world into the world of Vraki, in the Prosperity Treaty era, the long peace that followed the overthrow of the old kingdoms.",
   "t": "이야기는 파울린 14일, 1039 A.G.(가니라미 이후. 가니라미가 무너진 해부터 세는 브라키의 달력)에 시작합니다. 옛 왕국들이 무너진 뒤 찾아온 긴 평화, 《번영 조약》 시대에 해리는 우리 세계에서 브라키의 세계로 소환됩니다."
@@ -326,6 +338,10 @@
  "bd323974df6f": {
   "en": "So the site opens without a connection, and as an app if you install it, this browser keeps copies of the pages you open, with their scripts and font. Images and video are never saved, and nothing is sent anywhere.",
   "t": "연결 없이도 사이트가 열리도록(앱으로 설치했다면 앱으로도), 이 브라우저는 여러분이 연 페이지의 사본을 스크립트와 글꼴과 함께 보관합니다. 이미지와 동영상은 저장하지 않으며, 어디로도 아무것도 보내지 않습니다."
+ },
+ "bf218730a9e9": {
+  "en": "Couldn’t share it here. The address is {url}",
+  "t": "여기서는 공유할 수 없었습니다. 주소는 {url} 입니다"
  },
  "c3328c39b0e2": {
   "en": "Text",

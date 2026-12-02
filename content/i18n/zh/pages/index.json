@@ -67,6 +67,10 @@
   "en": "Get the typeface",
   "t": "获取字体"
  },
+ "1e50990fb8a1": {
+  "en": "Link copied. Paste it anywhere.",
+  "t": "链接已复制，可以粘贴到任何地方。"
+ },
  "1f17ac3c6c0d": {
   "en": "Video from May 2017: the Vraki Language app running beside Visual Studio, switching settings and translating text",
   "t": "2017 年 5 月的视频：Vraki Language 应用在 Visual Studio 旁运行，切换设置并翻译文本"
@@ -114,6 +118,10 @@
  "31b28abf4e09": {
   "en": "One glyph per English letter",
   "t": "每个英文字母一个字形"
+ },
+ "354e6608d593": {
+  "en": "<strong>Written in one continuous line.</strong> By hand, each letter enters on the left at mid-height, runs through its dots in order and goes straight on into the next letter without lifting the pen, until the writing moves to the next line.",
+  "t": "<strong>一笔连写到底。</strong>手写时，每个字母从左侧中间高度起笔，按顺序穿过它的各个点，不提笔直接连到下一个字母，直到换行为止。"
  },
  "3855931425eb": {
   "en": "This is the app's own conversion code, ported line by line to JavaScript and checked against output captured from the 2017 app. Pick a conversion type, press Translate, and flip the arrows to convert back. Everything runs in your browser.",
@@ -311,6 +319,10 @@
   "en": "A Text panel, a Vraki panel, a direction switch and a Settings pane full of toggles. Recorded while it was being built in May 2017.",
   "t": "一个文本面板、一个弗拉基面板、一个方向开关，以及满是开关的设置窗格。录制于 2017 年 5 月开发期间。"
  },
+ "b892a535fda7": {
+  "en": "<strong>Circles last.</strong> The circle markers of an upper case letter are always drawn after the character is finished, never while passing its dots. The whole alphabet is in <a href=\"https://www.husbandoutworld.com/lore/language/#alphabet\">World Lore › Vraki Language &amp; Font › Alphabet</a>.",
+  "t": "<strong>圆圈最后画。</strong>大写字母的圆圈标记总是在整个字符写完之后才画，绝不在经过它的点时顺手画上。完整的字母表见<a href=\"https://www.husbandoutworld.com/lore/language/#alphabet\">世界观 › 弗拉基语言与字体 › 字母表</a>。"
+ },
  "bcf7b1111733": {
   "en": "Opens on Paulin 14th, 1039 A.G. (After Ganyrami, the Vraki calendar's count from the year Ganyrami fell), when Harry is summoned out of our world into the world of Vraki, in the Prosperity Treaty era, the long peace that followed the overthrow of the old kingdoms.",
   "t": "故事开始于保林14日，1039 A.G.（即加尼拉米纪元，弗拉基历法从加尼拉米陷落那年起算），哈利被从我们的世界召唤到弗拉基的世界。那是《繁荣条约》时代，旧王国被推翻后迎来的漫长和平。"
@@ -326,6 +338,10 @@
  "bd323974df6f": {
   "en": "So the site opens without a connection, and as an app if you install it, this browser keeps copies of the pages you open, with their scripts and font. Images and video are never saved, and nothing is sent anywhere.",
   "t": "为了让网站在没有网络时也能打开（安装为应用后也一样），这个浏览器会保存你打开过的页面副本，以及它们的脚本和字体。图片和视频从不保存，也不会向任何地方发送任何内容。"
+ },
+ "bf218730a9e9": {
+  "en": "Couldn’t share it here. The address is {url}",
+  "t": "无法在这里分享。网址是 {url}"
  },
  "c3328c39b0e2": {
   "en": "Text",

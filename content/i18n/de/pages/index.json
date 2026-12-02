@@ -67,6 +67,10 @@
   "en": "Get the typeface",
   "t": "Die Schrift herunterladen"
  },
+ "1e50990fb8a1": {
+  "en": "Link copied. Paste it anywhere.",
+  "t": "Link kopiert. Füg ihn ein, wo du willst."
+ },
  "1f17ac3c6c0d": {
   "en": "Video from May 2017: the Vraki Language app running beside Visual Studio, switching settings and translating text",
   "t": "Video vom Mai 2017: die Vraki-Language-App neben Visual Studio, beim Umschalten von Einstellungen und Übersetzen von Text"
@@ -114,6 +118,10 @@
  "31b28abf4e09": {
   "en": "One glyph per English letter",
   "t": "Ein Zeichen pro englischem Buchstaben"
+ },
+ "354e6608d593": {
+  "en": "<strong>Written in one continuous line.</strong> By hand, each letter enters on the left at mid-height, runs through its dots in order and goes straight on into the next letter without lifting the pen, until the writing moves to the next line.",
+  "t": "<strong>In einer durchgehenden Linie geschrieben.</strong> Von Hand beginnt jeder Buchstabe links auf halber Höhe, läuft der Reihe nach durch seine Punkte und geht ohne Absetzen direkt in den nächsten Buchstaben über, bis die Schrift in die nächste Zeile wechselt."
  },
  "3855931425eb": {
   "en": "This is the app's own conversion code, ported line by line to JavaScript and checked against output captured from the 2017 app. Pick a conversion type, press Translate, and flip the arrows to convert back. Everything runs in your browser.",
@@ -311,6 +319,10 @@
   "en": "A Text panel, a Vraki panel, a direction switch and a Settings pane full of toggles. Recorded while it was being built in May 2017.",
   "t": "Ein Textfeld, ein Vraki-Feld, ein Richtungsschalter und ein Einstellungsbereich voller Schalter. Aufgenommen während der Entwicklung im Mai 2017."
  },
+ "b892a535fda7": {
+  "en": "<strong>Circles last.</strong> The circle markers of an upper case letter are always drawn after the character is finished, never while passing its dots. The whole alphabet is in <a href=\"https://www.husbandoutworld.com/lore/language/#alphabet\">World Lore › Vraki Language &amp; Font › Alphabet</a>.",
+  "t": "<strong>Kreise zuletzt.</strong> Die Kreismarken eines Großbuchstabens werden immer erst gezeichnet, wenn das Zeichen fertig ist, nie beim Durchlaufen seiner Punkte. Das ganze Alphabet findest du unter <a href=\"https://www.husbandoutworld.com/lore/language/#alphabet\">Weltlore › Vraki-Sprache &amp; Schrift › Alphabet</a>."
+ },
  "bcf7b1111733": {
   "en": "Opens on Paulin 14th, 1039 A.G. (After Ganyrami, the Vraki calendar's count from the year Ganyrami fell), when Harry is summoned out of our world into the world of Vraki, in the Prosperity Treaty era, the long peace that followed the overthrow of the old kingdoms.",
   "t": "Beginnt am 14. Paulin 1039 A.G. (After Ganyrami, die Zählung des Vraki-Kalenders ab dem Jahr, in dem Ganyrami fiel), als Harry aus unserer Welt in die Welt von Vraki gerufen wird, in der Ära des Wohlstandsvertrags, dem langen Frieden nach dem Sturz der alten Königreiche."
@@ -326,6 +338,10 @@
  "bd323974df6f": {
   "en": "So the site opens without a connection, and as an app if you install it, this browser keeps copies of the pages you open, with their scripts and font. Images and video are never saved, and nothing is sent anywhere.",
   "t": "Damit die Seite auch ohne Verbindung öffnet, und als App, wenn du sie installierst, speichert dieser Browser Kopien der Seiten, die du öffnest, samt Skripten und Schrift. Bilder und Videos werden nie gespeichert, und nichts wird irgendwohin gesendet."
+ },
+ "bf218730a9e9": {
+  "en": "Couldn’t share it here. The address is {url}",
+  "t": "Teilen geht hier nicht. Die Adresse ist {url}"
  },
  "c3328c39b0e2": {
   "en": "Text",

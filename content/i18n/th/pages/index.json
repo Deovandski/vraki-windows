@@ -67,6 +67,10 @@
   "en": "Get the typeface",
   "t": "รับฟอนต์"
  },
+ "1e50990fb8a1": {
+  "en": "Link copied. Paste it anywhere.",
+  "t": "คัดลอกลิงก์แล้ว วางได้ทุกที่"
+ },
  "1f17ac3c6c0d": {
   "en": "Video from May 2017: the Vraki Language app running beside Visual Studio, switching settings and translating text",
   "t": "วิดีโอจากเดือนพฤษภาคม 2017: แอป Vraki Language ทำงานข้าง Visual Studio สลับการตั้งค่าและแปลข้อความ"
@@ -114,6 +118,10 @@
  "31b28abf4e09": {
   "en": "One glyph per English letter",
   "t": "หนึ่งอักขระต่อหนึ่งตัวอักษรภาษาอังกฤษ"
+ },
+ "354e6608d593": {
+  "en": "<strong>Written in one continuous line.</strong> By hand, each letter enters on the left at mid-height, runs through its dots in order and goes straight on into the next letter without lifting the pen, until the writing moves to the next line.",
+  "t": "<strong>เขียนเป็นเส้นเดียวต่อเนื่อง</strong> เมื่อเขียนด้วยมือ ตัวอักษรแต่ละตัวจะเริ่มจากด้านซ้ายที่ความสูงครึ่งหนึ่ง ลากผ่านจุดตามลำดับ แล้วต่อไปยังตัวอักษรถัดไปทันทีโดยไม่ยกปากกา จนกว่าจะขึ้นบรรทัดใหม่"
  },
  "3855931425eb": {
   "en": "This is the app's own conversion code, ported line by line to JavaScript and checked against output captured from the 2017 app. Pick a conversion type, press Translate, and flip the arrows to convert back. Everything runs in your browser.",
@@ -311,6 +319,10 @@
   "en": "A Text panel, a Vraki panel, a direction switch and a Settings pane full of toggles. Recorded while it was being built in May 2017.",
   "t": "แผงข้อความ แผงวรากี สวิตช์ทิศทาง และแผงการตั้งค่าที่เต็มไปด้วยปุ่มสลับ บันทึกขณะกำลังพัฒนาในเดือนพฤษภาคม 2017"
  },
+ "b892a535fda7": {
+  "en": "<strong>Circles last.</strong> The circle markers of an upper case letter are always drawn after the character is finished, never while passing its dots. The whole alphabet is in <a href=\"https://www.husbandoutworld.com/lore/language/#alphabet\">World Lore › Vraki Language &amp; Font › Alphabet</a>.",
+  "t": "<strong>วงกลมวาดทีหลังสุด</strong> วงกลมกำกับของตัวอักษรพิมพ์ใหญ่จะวาดหลังจากเขียนตัวอักษรเสร็จแล้วเสมอ ไม่วาดระหว่างที่ลากผ่านจุด ดูตัวอักษรทั้งหมดได้ที่<a href=\"https://www.husbandoutworld.com/lore/language/#alphabet\">ตำนานโลก › ภาษาและฟอนต์วรากี › ตัวอักษร</a>"
+ },
  "bcf7b1111733": {
   "en": "Opens on Paulin 14th, 1039 A.G. (After Ganyrami, the Vraki calendar's count from the year Ganyrami fell), when Harry is summoned out of our world into the world of Vraki, in the Prosperity Treaty era, the long peace that followed the overthrow of the old kingdoms.",
   "t": "เริ่มต้นในวันที่ 14 เปาลิน 1039 A.G. (หลังกานิรามิ ปฏิทินวรากีที่นับจากปีที่กานิรามิล่มสลาย) เมื่อแฮร์รีถูกอัญเชิญออกจากโลกของเราไปยังโลกของวรากี ในยุคสนธิสัญญาแห่งความรุ่งเรือง สันติภาพอันยาวนานที่ตามมาหลังการโค่นล้มอาณาจักรเก่า"
@@ -326,6 +338,10 @@
  "bd323974df6f": {
   "en": "So the site opens without a connection, and as an app if you install it, this browser keeps copies of the pages you open, with their scripts and font. Images and video are never saved, and nothing is sent anywhere.",
   "t": "เพื่อให้เว็บไซต์เปิดได้แม้ไม่มีอินเทอร์เน็ต และเปิดเป็นแอปได้หากคุณติดตั้ง เบราว์เซอร์นี้จะเก็บสำเนาของหน้าที่คุณเปิด พร้อมสคริปต์และฟอนต์ไว้ ไม่มีการบันทึกรูปภาพและวิดีโอ และไม่มีการส่งข้อมูลใด ๆ ไปที่ไหน"
+ },
+ "bf218730a9e9": {
+  "en": "Couldn’t share it here. The address is {url}",
+  "t": "แชร์จากที่นี่ไม่ได้ ที่อยู่คือ {url}"
  },
  "c3328c39b0e2": {
   "en": "Text",

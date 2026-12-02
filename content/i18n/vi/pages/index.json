@@ -67,6 +67,10 @@
   "en": "Get the typeface",
   "t": "Tải phông chữ"
  },
+ "1e50990fb8a1": {
+  "en": "Link copied. Paste it anywhere.",
+  "t": "Đã sao chép liên kết. Dán vào bất cứ đâu."
+ },
  "1f17ac3c6c0d": {
   "en": "Video from May 2017: the Vraki Language app running beside Visual Studio, switching settings and translating text",
   "t": "Video từ tháng 5 năm 2017: ứng dụng Vraki Language chạy cạnh Visual Studio, đổi cài đặt và dịch văn bản"
@@ -114,6 +118,10 @@
  "31b28abf4e09": {
   "en": "One glyph per English letter",
   "t": "Mỗi chữ cái tiếng Anh một ký tự"
+ },
+ "354e6608d593": {
+  "en": "<strong>Written in one continuous line.</strong> By hand, each letter enters on the left at mid-height, runs through its dots in order and goes straight on into the next letter without lifting the pen, until the writing moves to the next line.",
+  "t": "<strong>Viết bằng một nét liền.</strong> Khi viết tay, mỗi chữ bắt đầu từ bên trái ở độ cao giữa, đi qua các chấm theo thứ tự và nối thẳng sang chữ tiếp theo mà không nhấc bút, cho đến khi xuống dòng."
  },
  "3855931425eb": {
   "en": "This is the app's own conversion code, ported line by line to JavaScript and checked against output captured from the 2017 app. Pick a conversion type, press Translate, and flip the arrows to convert back. Everything runs in your browser.",
@@ -311,6 +319,10 @@
   "en": "A Text panel, a Vraki panel, a direction switch and a Settings pane full of toggles. Recorded while it was being built in May 2017.",
   "t": "Một khung Văn bản, một khung Vraki, một công tắc đổi chiều và một khung Cài đặt đầy nút bật tắt. Được quay khi đang phát triển vào tháng 5 năm 2017."
  },
+ "b892a535fda7": {
+  "en": "<strong>Circles last.</strong> The circle markers of an upper case letter are always drawn after the character is finished, never while passing its dots. The whole alphabet is in <a href=\"https://www.husbandoutworld.com/lore/language/#alphabet\">World Lore › Vraki Language &amp; Font › Alphabet</a>.",
+  "t": "<strong>Vòng tròn vẽ sau cùng.</strong> Các vòng tròn đánh dấu của chữ hoa luôn được vẽ sau khi viết xong chữ, không bao giờ vẽ khi đang đi qua các chấm. Toàn bộ bảng chữ cái có trong <a href=\"https://www.husbandoutworld.com/lore/language/#alphabet\">Thế giới quan › Ngôn ngữ &amp; Phông chữ Vraki › Bảng chữ cái</a>."
+ },
  "bcf7b1111733": {
   "en": "Opens on Paulin 14th, 1039 A.G. (After Ganyrami, the Vraki calendar's count from the year Ganyrami fell), when Harry is summoned out of our world into the world of Vraki, in the Prosperity Treaty era, the long peace that followed the overthrow of the old kingdoms.",
   "t": "Câu chuyện mở đầu vào ngày 14 tháng Paulin năm 1039 A.G. (After Ganyrami, cách lịch Vraki tính năm từ năm Ganyrami sụp đổ), khi Harry bị triệu hồi khỏi thế giới của chúng ta sang thế giới Vraki, trong thời kỳ Hiệp ước Thịnh vượng, nền hòa bình dài lâu sau khi các vương quốc cũ bị lật đổ."
@@ -326,6 +338,10 @@
  "bd323974df6f": {
   "en": "So the site opens without a connection, and as an app if you install it, this browser keeps copies of the pages you open, with their scripts and font. Images and video are never saved, and nothing is sent anywhere.",
   "t": "Để trang web mở được khi không có mạng, và mở như một ứng dụng nếu bạn cài đặt, trình duyệt này lưu bản sao các trang bạn đã mở, cùng tập lệnh và phông chữ. Hình ảnh và video không bao giờ được lưu, và không có gì được gửi đi đâu cả."
+ },
+ "bf218730a9e9": {
+  "en": "Couldn’t share it here. The address is {url}",
+  "t": "Không thể chia sẻ ở đây. Địa chỉ là {url}"
  },
  "c3328c39b0e2": {
   "en": "Text",
