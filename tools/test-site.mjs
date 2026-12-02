@@ -29,6 +29,10 @@ for (const page of ['index.html', 'debug/index.html', ...langs.flatMap((l) => [`
   assert.doesNotMatch(html, /hide-sm/, `${page}: no links hidden on phones`);
   assert.match(html, /<script src="(\.\.\/)*nav-menu\.js" defer><\/script>/, `${page}: the menu's script`);
   assert.match(html, /<link rel="stylesheet" href="(\.\.\/)*nav-menu\.css">/, `${page}: the menu's stylesheet`);
+  // Share this page (#21): in Settings › App after Install app, hidden until the script finds the installed app.
+  assert.match(html, /<div class="install-app" data-install-app(="")?>[^]*?<\/div>\s*(<!--[^]*?-->\s*)?<div class="share-page" data-share-page(="")? data-when="installed" hidden(="")?>/, `${page}: Share this page follows Install app, hidden`);
+  assert.match(html, /<script src="(\.\.\/)*share-page\.js" defer><\/script>/, `${page}: the share button's script`);
+  assert.match(html, /data-k="share-page\.copied"/, `${page}: the share button's words are in the page`);
   if (page.includes('/') && !page.startsWith('debug/')) assert.doesNotMatch(html, /<summary[^>]*lang="en"|navmenu__here"[^>]*lang="en"/, `${page}: the menu button is translated (not left in English)`);
   if (page.includes('/') && !page.startsWith('debug/')) assert.doesNotMatch(html, /pixel-loader__bubble">Please wait a sec/, `${page}: the loader's bubble is translated`);
 }

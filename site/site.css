@@ -300,8 +300,10 @@ footer p { margin: 4px 0; max-width: 52rem; }
 .site-settings select { font: inherit; padding: 4px 8px; border-radius: 6px; border: 1px solid var(--rule); background: var(--paper-2); color: var(--ink); max-width: 60%; }
 .site-settings input[type="range"] { accent-color: var(--crimson); width: 9rem; }
 .site-settings .setting-link { margin: 0; padding: 6px 0 12px; border-bottom: 1px solid var(--rule); font-size: 14px; text-align: end; }
-.site-settings { --install-accent: var(--crimson); --install-ink: #fff; --install-muted: var(--ink-soft); }
-.site-settings .setting .install-app { justify-items: end; text-align: end; max-width: 70%; }
+.site-settings { --install-accent: var(--crimson); --install-ink: #fff; --install-muted: var(--ink-soft); --share-accent: var(--crimson); --share-muted: var(--ink-soft); }
+/* App: Install app, then Share this page (installed app only), stacked at the row's end. */
+.site-settings .setting-app__tools { display: grid; gap: 0.6rem; justify-items: end; max-width: 70%; }
+.site-settings .setting .install-app, .site-settings .setting .share-page { justify-items: end; text-align: end; }
 .site-settings .setting-app { align-items: flex-start; }
 .site-settings .setting-debug { border-bottom: 0; }
 /* The DEBUG button looks like the terminal it opens (debug/index.html): black, green, monospace. */
