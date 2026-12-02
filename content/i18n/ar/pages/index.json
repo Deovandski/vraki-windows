@@ -67,6 +67,10 @@
   "en": "Get the typeface",
   "t": "احصل على الخط"
  },
+ "1e50990fb8a1": {
+  "en": "Link copied. Paste it anywhere.",
+  "t": "تم نسخ الرابط. الصقه في أي مكان."
+ },
  "1f17ac3c6c0d": {
   "en": "Video from May 2017: the Vraki Language app running beside Visual Studio, switching settings and translating text",
   "t": "فيديو من مايو 2017: تطبيق Vraki Language يعمل بجوار Visual Studio، يبدّل الإعدادات ويترجم النص"
@@ -114,6 +118,10 @@
  "31b28abf4e09": {
   "en": "One glyph per English letter",
   "t": "رمز واحد لكل حرف إنجليزي"
+ },
+ "354e6608d593": {
+  "en": "<strong>Written in one continuous line.</strong> By hand, each letter enters on the left at mid-height, runs through its dots in order and goes straight on into the next letter without lifting the pen, until the writing moves to the next line.",
+  "t": "<strong>يُكتب بخط واحد متصل.</strong> عند الكتابة باليد يبدأ كل حرف من اليسار عند منتصف الارتفاع، ويمرّ بنقاطه بالترتيب، ثم يكمل مباشرة إلى الحرف التالي دون رفع القلم، حتى تنتقل الكتابة إلى السطر التالي."
  },
  "3855931425eb": {
   "en": "This is the app's own conversion code, ported line by line to JavaScript and checked against output captured from the 2017 app. Pick a conversion type, press Translate, and flip the arrows to convert back. Everything runs in your browser.",
@@ -311,6 +319,10 @@
   "en": "A Text panel, a Vraki panel, a direction switch and a Settings pane full of toggles. Recorded while it was being built in May 2017.",
   "t": "لوحة للنص، ولوحة لفراكي، ومفتاح للاتجاه، ولوحة إعدادات مليئة بالمفاتيح. سُجّل أثناء بنائه في مايو 2017."
  },
+ "b892a535fda7": {
+  "en": "<strong>Circles last.</strong> The circle markers of an upper case letter are always drawn after the character is finished, never while passing its dots. The whole alphabet is in <a href=\"https://www.husbandoutworld.com/lore/language/#alphabet\">World Lore › Vraki Language &amp; Font › Alphabet</a>.",
+  "t": "<strong>الدوائر في النهاية.</strong> تُرسم العلامات الدائرية للحرف الكبير دائمًا بعد الانتهاء من الحرف، ولا تُرسم أبدًا أثناء المرور بنقاطه. الأبجدية كاملة في <a href=\"https://www.husbandoutworld.com/lore/language/#alphabet\">عالم القصة › لغة وخط فراكي › الأبجدية</a>."
+ },
  "bcf7b1111733": {
   "en": "Opens on Paulin 14th, 1039 A.G. (After Ganyrami, the Vraki calendar's count from the year Ganyrami fell), when Harry is summoned out of our world into the world of Vraki, in the Prosperity Treaty era, the long peace that followed the overthrow of the old kingdoms.",
   "t": "تبدأ في 14 باولين من عام 1039 A.G. (أي بعد غانيرامي، وهو تقويم فراكي الذي يبدأ العدّ من السنة التي سقط فيها غانيرامي)، حين يُستدعى هاري من عالمنا إلى عالم فراكي، في عصر معاهدة الرخاء، السلام الطويل الذي أعقب الإطاحة بالممالك القديمة."
@@ -326,6 +338,10 @@
  "bd323974df6f": {
   "en": "So the site opens without a connection, and as an app if you install it, this browser keeps copies of the pages you open, with their scripts and font. Images and video are never saved, and nothing is sent anywhere.",
   "t": "لكي يفتح الموقع دون اتصال، وكتطبيق إن ثبّتّه، يحتفظ هذا المتصفح بنسخ من الصفحات التي تفتحها، مع نصوصها البرمجية والخط. لا تُحفظ الصور ولا مقاطع الفيديو أبدًا، ولا يُرسل أي شيء إلى أي مكان."
+ },
+ "bf218730a9e9": {
+  "en": "Couldn’t share it here. The address is {url}",
+  "t": "تعذّرت المشاركة هنا. العنوان هو {url}"
  },
  "c3328c39b0e2": {
   "en": "Text",

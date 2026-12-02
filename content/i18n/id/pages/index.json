@@ -67,6 +67,10 @@
   "en": "Get the typeface",
   "t": "Dapatkan fonnya"
  },
+ "1e50990fb8a1": {
+  "en": "Link copied. Paste it anywhere.",
+  "t": "Tautan disalin. Tempel di mana saja."
+ },
  "1f17ac3c6c0d": {
   "en": "Video from May 2017: the Vraki Language app running beside Visual Studio, switching settings and translating text",
   "t": "Video dari Mei 2017: aplikasi Vraki Language berjalan di samping Visual Studio, mengganti pengaturan dan menerjemahkan teks"
@@ -114,6 +118,10 @@
  "31b28abf4e09": {
   "en": "One glyph per English letter",
   "t": "Satu glif untuk setiap huruf Inggris"
+ },
+ "354e6608d593": {
+  "en": "<strong>Written in one continuous line.</strong> By hand, each letter enters on the left at mid-height, runs through its dots in order and goes straight on into the next letter without lifting the pen, until the writing moves to the next line.",
+  "t": "<strong>Ditulis dalam satu garis bersambung.</strong> Dengan tangan, setiap huruf masuk dari kiri di setengah tinggi, melewati titik-titiknya secara berurutan dan langsung berlanjut ke huruf berikutnya tanpa mengangkat pena, sampai tulisan pindah ke baris berikutnya."
  },
  "3855931425eb": {
   "en": "This is the app's own conversion code, ported line by line to JavaScript and checked against output captured from the 2017 app. Pick a conversion type, press Translate, and flip the arrows to convert back. Everything runs in your browser.",
@@ -311,6 +319,10 @@
   "en": "A Text panel, a Vraki panel, a direction switch and a Settings pane full of toggles. Recorded while it was being built in May 2017.",
   "t": "Panel Teks, panel Vraki, sakelar arah, dan panel Pengaturan yang penuh tombol. Direkam saat sedang dibangun pada Mei 2017."
  },
+ "b892a535fda7": {
+  "en": "<strong>Circles last.</strong> The circle markers of an upper case letter are always drawn after the character is finished, never while passing its dots. The whole alphabet is in <a href=\"https://www.husbandoutworld.com/lore/language/#alphabet\">World Lore › Vraki Language &amp; Font › Alphabet</a>.",
+  "t": "<strong>Lingkaran paling akhir.</strong> Penanda lingkaran pada huruf besar selalu digambar setelah karakternya selesai, tidak pernah saat melewati titik-titiknya. Alfabet lengkapnya ada di <a href=\"https://www.husbandoutworld.com/lore/language/#alphabet\">Lore Dunia › Bahasa &amp; Fon Vraki › Alfabet</a>."
+ },
  "bcf7b1111733": {
   "en": "Opens on Paulin 14th, 1039 A.G. (After Ganyrami, the Vraki calendar's count from the year Ganyrami fell), when Harry is summoned out of our world into the world of Vraki, in the Prosperity Treaty era, the long peace that followed the overthrow of the old kingdoms.",
   "t": "Dimulai pada 14 Paulin 1039 A.G. (After Ganyrami, hitungan kalender Vraki sejak tahun Ganyrami jatuh), ketika Harry dipanggil keluar dari dunia kita ke dunia Vraki, pada era Perjanjian Kemakmuran, masa damai panjang setelah kerajaan-kerajaan lama digulingkan."
@@ -326,6 +338,10 @@
  "bd323974df6f": {
   "en": "So the site opens without a connection, and as an app if you install it, this browser keeps copies of the pages you open, with their scripts and font. Images and video are never saved, and nothing is sent anywhere.",
   "t": "Agar situs bisa dibuka tanpa koneksi, dan sebagai aplikasi jika Anda memasangnya, peramban ini menyimpan salinan halaman yang Anda buka, beserta skrip dan fonnya. Gambar dan video tidak pernah disimpan, dan tidak ada yang dikirim ke mana pun."
+ },
+ "bf218730a9e9": {
+  "en": "Couldn’t share it here. The address is {url}",
+  "t": "Tidak bisa dibagikan di sini. Alamatnya {url}"
  },
  "c3328c39b0e2": {
   "en": "Text",

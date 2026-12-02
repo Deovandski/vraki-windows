@@ -67,6 +67,10 @@
   "en": "Get the typeface",
   "t": "टाइपफ़ेस पाएँ"
  },
+ "1e50990fb8a1": {
+  "en": "Link copied. Paste it anywhere.",
+  "t": "लिंक कॉपी हो गया। कहीं भी पेस्ट करो।"
+ },
  "1f17ac3c6c0d": {
   "en": "Video from May 2017: the Vraki Language app running beside Visual Studio, switching settings and translating text",
   "t": "मई 2017 का वीडियो: Visual Studio के बगल में चलता Vraki Language ऐप, सेटिंग्स बदलते और टेक्स्ट का अनुवाद करते हुए"
@@ -114,6 +118,10 @@
  "31b28abf4e09": {
   "en": "One glyph per English letter",
   "t": "हर अंग्रेज़ी अक्षर के लिए एक ग्लिफ़"
+ },
+ "354e6608d593": {
+  "en": "<strong>Written in one continuous line.</strong> By hand, each letter enters on the left at mid-height, runs through its dots in order and goes straight on into the next letter without lifting the pen, until the writing moves to the next line.",
+  "t": "<strong>एक लगातार रेखा में लिखा जाता है।</strong> हाथ से लिखते समय हर अक्षर बाईं ओर बीच की ऊँचाई से शुरू होता है, अपने बिंदुओं से क्रम से गुज़रता है और कलम उठाए बिना सीधे अगले अक्षर में चला जाता है, जब तक लिखावट अगली पंक्ति पर न जाए।"
  },
  "3855931425eb": {
   "en": "This is the app's own conversion code, ported line by line to JavaScript and checked against output captured from the 2017 app. Pick a conversion type, press Translate, and flip the arrows to convert back. Everything runs in your browser.",
@@ -311,6 +319,10 @@
   "en": "A Text panel, a Vraki panel, a direction switch and a Settings pane full of toggles. Recorded while it was being built in May 2017.",
   "t": "एक टेक्स्ट पैनल, एक व्राकी पैनल, एक दिशा स्विच और टॉगल से भरा सेटिंग्स पैन। मई 2017 में बनते समय रिकॉर्ड किया गया।"
  },
+ "b892a535fda7": {
+  "en": "<strong>Circles last.</strong> The circle markers of an upper case letter are always drawn after the character is finished, never while passing its dots. The whole alphabet is in <a href=\"https://www.husbandoutworld.com/lore/language/#alphabet\">World Lore › Vraki Language &amp; Font › Alphabet</a>.",
+  "t": "<strong>वृत्त सबसे आख़िर में।</strong> बड़े अक्षर के वृत्त के निशान हमेशा अक्षर पूरा होने के बाद बनाए जाते हैं, उसके बिंदुओं से गुज़रते समय कभी नहीं। पूरी वर्णमाला <a href=\"https://www.husbandoutworld.com/lore/language/#alphabet\">संसार › व्राकी भाषा &amp; फ़ॉन्ट › वर्णमाला</a> में है।"
+ },
  "bcf7b1111733": {
   "en": "Opens on Paulin 14th, 1039 A.G. (After Ganyrami, the Vraki calendar's count from the year Ganyrami fell), when Harry is summoned out of our world into the world of Vraki, in the Prosperity Treaty era, the long peace that followed the overthrow of the old kingdoms.",
   "t": "कहानी पॉलिन 14, 1039 A.G. (गनिरामी के बाद, यानी व्राकी कैलेंडर की गिनती उस साल से जब गनिरामी का पतन हुआ) को शुरू होती है, जब हैरी को हमारी दुनिया से व्राकी की दुनिया में बुलाया जाता है, समृद्धि संधि के युग में, यानी पुराने राज्यों के तख़्तापलट के बाद आई लंबी शांति के दौर में।"
@@ -326,6 +338,10 @@
  "bd323974df6f": {
   "en": "So the site opens without a connection, and as an app if you install it, this browser keeps copies of the pages you open, with their scripts and font. Images and video are never saved, and nothing is sent anywhere.",
   "t": "ताकि साइट बिना इंटरनेट के भी खुले, और इंस्टॉल करने पर ऐप की तरह भी, यह ब्राउज़र आपके खोले गए पेजों की कॉपी उनकी स्क्रिप्ट और फ़ॉन्ट के साथ रखता है। तस्वीरें और वीडियो कभी सेव नहीं होते, और कुछ भी कहीं नहीं भेजा जाता।"
+ },
+ "bf218730a9e9": {
+  "en": "Couldn’t share it here. The address is {url}",
+  "t": "यहाँ से शेयर नहीं हो सका। पता है {url}"
  },
  "c3328c39b0e2": {
   "en": "Text",

@@ -67,6 +67,10 @@
   "en": "Get the typeface",
   "t": "書体を入手する"
  },
+ "1e50990fb8a1": {
+  "en": "Link copied. Paste it anywhere.",
+  "t": "リンクをコピーしました。どこにでも貼り付けられます。"
+ },
  "1f17ac3c6c0d": {
   "en": "Video from May 2017: the Vraki Language app running beside Visual Studio, switching settings and translating text",
   "t": "2017 年 5 月の動画：Visual Studio の横で動く Vraki Language アプリ。設定を切り替え、テキストを翻訳しています"
@@ -114,6 +118,10 @@
  "31b28abf4e09": {
   "en": "One glyph per English letter",
   "t": "英語の 1 文字に 1 つの字形"
+ },
+ "354e6608d593": {
+  "en": "<strong>Written in one continuous line.</strong> By hand, each letter enters on the left at mid-height, runs through its dots in order and goes straight on into the next letter without lifting the pen, until the writing moves to the next line.",
+  "t": "<strong>一本の線で続けて書く。</strong>手書きでは、各文字は左側の中ほどの高さから入り、点を順にたどって、ペンを離さずそのまま次の文字へ続きます。改行するまでそのままです。"
  },
  "3855931425eb": {
   "en": "This is the app's own conversion code, ported line by line to JavaScript and checked against output captured from the 2017 app. Pick a conversion type, press Translate, and flip the arrows to convert back. Everything runs in your browser.",
@@ -311,6 +319,10 @@
   "en": "A Text panel, a Vraki panel, a direction switch and a Settings pane full of toggles. Recorded while it was being built in May 2017.",
   "t": "テキストパネル、ヴラキパネル、方向スイッチ、そしてトグルが並ぶ設定ペイン。2017 年 5 月、開発中に録画したものです。"
  },
+ "b892a535fda7": {
+  "en": "<strong>Circles last.</strong> The circle markers of an upper case letter are always drawn after the character is finished, never while passing its dots. The whole alphabet is in <a href=\"https://www.husbandoutworld.com/lore/language/#alphabet\">World Lore › Vraki Language &amp; Font › Alphabet</a>.",
+  "t": "<strong>丸印は最後に。</strong>大文字の丸印は、文字を書き終えてから必ず最後に書きます。点を通る途中では書きません。アルファベット全体は<a href=\"https://www.husbandoutworld.com/lore/language/#alphabet\">世界観 › ヴラキ語 &amp; フォント › アルファベット</a>にあります。"
+ },
  "bcf7b1111733": {
   "en": "Opens on Paulin 14th, 1039 A.G. (After Ganyrami, the Vraki calendar's count from the year Ganyrami fell), when Harry is summoned out of our world into the world of Vraki, in the Prosperity Treaty era, the long peace that followed the overthrow of the old kingdoms.",
   "t": "物語はパウリン14日、1039 A.G.（ガニラミ紀元。ガニラミが滅んだ年から数えるヴラキの暦）に始まります。プロスペリティ・トリーティの時代、古い王国が倒されたあとに続いた長い平和のなか、ハリーは私たちの世界からヴラキの世界へと召喚されます。"
@@ -326,6 +338,10 @@
  "bd323974df6f": {
   "en": "So the site opens without a connection, and as an app if you install it, this browser keeps copies of the pages you open, with their scripts and font. Images and video are never saved, and nothing is sent anywhere.",
   "t": "オフラインでも（アプリとしてインストールした場合も）サイトを開けるように、このブラウザは開いたページのコピーを、スクリプトやフォントと一緒に保存します。画像や動画は保存せず、どこにも何も送信しません。"
+ },
+ "bf218730a9e9": {
+  "en": "Couldn’t share it here. The address is {url}",
+  "t": "ここでは共有できませんでした。アドレスは {url} です"
  },
  "c3328c39b0e2": {
   "en": "Text",
