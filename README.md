@@ -139,6 +139,8 @@ Like [Deo's LED Matrix Manager](https://github.com/Deovandski/Deo-s-Framework16-
 
 **AI assistance.** The 2026 restoration (repository layout, website, JavaScript port, docs and workflows) was done with help from Claude (Anthropic). The website's translations into 14 languages were written by Claude from the English original; translated pages carry a banner saying so. Commits it contributed to are marked `Co-Authored-By: Claude`. The 2017 code is entirely the original.
 
+**Contributions.** Every issue, pull request or suggested code from anyone other than Deovandski is flagged (the `needs-deo-interview` label) for him to talk with you first. Nobody, human or agent, runs its code until he has reviewed and approved it.
+
 ## License
 
 [MIT](LICENSE) © 2017 Deovandski Skibinski Junior. The Vraki typeface in `site/fonts/` is not covered by the MIT license; it has [its own license](site/fonts/LICENSE.md).
