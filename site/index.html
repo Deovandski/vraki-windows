@@ -36,7 +36,13 @@
         if (!d.dataset.lang) {
           var ok = (d.dataset.langs || "").split(" "), w = s.lang, n = navigator.languages || [navigator.language || ""];
           for (var i = 0; i < n.length && !w; i++) { var c = String(n[i]).toLowerCase().split("-")[0]; if (c === "en" || ok.indexOf(c) >= 0) w = c; }
-          if (w && w !== "en" && ok.indexOf(w) >= 0) location.replace(root + w + "/" + page + location.search + location.hash);
+          // With no signal, sw.js sends a translated page that was never saved to its English copy, marked
+          // ?offline-english (#29; the name is ENGLISH_MARK in sw.js: change both). Stay there, and drop the mark, so a
+          // reload with signal goes back to the chosen language.
+          var mark = /([?&])offline-english(?:=[^&]*)?(&|$)/;
+          if (mark.test(location.search)) {
+            try { history.replaceState(history.state, "", location.pathname + location.search.replace(mark, function (m, a, b) { return b ? a : ""; }) + location.hash); } catch (e) { /* keep the mark */ }
+          } else if (w && w !== "en" && ok.indexOf(w) >= 0) location.replace(root + w + "/" + page + location.search + location.hash);
         }
       } catch (e) { /* private mode: no saved settings */ }
       // Keep the browser's install offer for the Install app button (install-app.js), even if it comes early.

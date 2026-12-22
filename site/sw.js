@@ -13,11 +13,17 @@
 // with a tiny "not modified". With no answer in 4 seconds, or no signal, the saved copy is used if there is one.
 // So the first visit after a deploy always shows the new site. (This site has no build hashes in file names, so
 // nothing is ever served from the saved copy first.)
+// With no signal, a translated page that was never saved (/ja/debug/) sends the visitor to its English address
+// (/debug/?offline-english) when the English copy is saved (#29, the template's Deovandski/Deovandski-repo-template#50
+// done another way). The template shows the English copy at the translated address, but pages here use relative links
+// (site.css, data-root="./"), which only work at their own address. The mark tells the head script in index.html not to
+// send the visitor back to the translated page.
 // Every address the worker handles is under its scope (/vraki-windows/), so on the shared deovandski.github.io
 // address it never touches the other repos' sites, and its saved files are named after that path.
 //
 // Change VERSION to throw away everything saved and start over (do it whenever this file's rules change).
-const VERSION = 'v1';
+// v2: a translated page that was never saved sends the visitor to its saved English copy (#29).
+const VERSION = 'v2';
 const SCOPE = new URL(self.registration.scope);
 const PREFIX = `site${SCOPE.pathname}`;         // "site/vraki-windows/": one name per site on a shared origin
 const CACHE = `${PREFIX}${VERSION}`;
@@ -31,6 +37,22 @@ const fresh = (href) => new Request(href, { cache: 'no-cache', credentials: 'sam
 const inScope = (url) => url.origin === SCOPE.origin && url.href.startsWith(SCOPE.href);
 /** A page's address without #hash or ?query, so /?x and /#try share one saved copy. */
 const pageKey = (url) => url.origin + url.pathname;
+
+/** The mark on an English address the worker sent the visitor to (index.html's head script reads it too: change both). */
+const ENGLISH_MARK = 'offline-english';
+
+/** The English address of a translated page (/ja/debug/ -> /debug/?offline-english), when that page is saved. A first
+ *  folder counts as a language only when the English copy's own Language menu lists it, so /debug/ itself never does. */
+async function savedEnglish(cache, pageUrl) {
+  const url = new URL(pageUrl);
+  const [, lang, rest] = /^([^/]+)\/(.*)$/.exec(pageKey(url).slice(SCOPE.href.length)) ?? [];
+  const copy = lang && (await cache.match(SCOPE.href + rest));
+  if (!copy || !(await copy.text()).includes(`<option value="${lang}"`)) return undefined;
+  const english = new URL(SCOPE.href + rest);
+  english.search = url.search;
+  english.searchParams.set(ENGLISH_MARK, '');
+  return english.href.replace(`${ENGLISH_MARK}=`, ENGLISH_MARK);
+}
 
 /** Same-site stylesheets, scripts and preloads (the Vraki font) in a page's HTML, never its images. */
 function assetsOf(html, pageUrl) {
@@ -92,7 +114,15 @@ async function networkFirst(request, key) {
   } catch {
     // no signal: fall through to the saved copy
   }
-  return (await cache.match(key)) ?? network;
+  const saved = await cache.match(key);
+  if (saved) return saved;
+  // Never saved: wait for the network. With no signal, a translated page can still open in English, at its own address.
+  // (The browser keeps the #hash across the redirect.)
+  return network.catch(async (error) => {
+    const english = request.mode === 'navigate' && (await savedEnglish(cache, request.url));
+    if (english) return Response.redirect(english, 302);
+    throw error;
+  });
 }
 
 self.addEventListener('fetch', (event) => {

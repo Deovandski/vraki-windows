@@ -91,7 +91,7 @@ Docs: [How the conversions work](docs/ALGORITHMS.md) · [Microsoft Store](docs/S
 
 ## Installable app
 
-The website can be installed as an app (Android, iPhone/iPad, Chrome and Edge on a computer), and it opens without a connection once you've visited. It's a web app: `site/manifest.webmanifest`, icons in `site/icons/` (made from the 2017 app's own 300px tile, `legacy/Vraki Language/Assets/Square150x150Logo.scale-200.png`), and a service worker, `site/sw.js`, adapted from Deovandski-repo-template. The worker asks the network first every time, so a new deploy always shows; it uses its saved copy only with no signal. It never saves images or video.
+The website can be installed as an app (Android, iPhone/iPad, Chrome and Edge on a computer), and it opens without a connection once you've visited. It's a web app: `site/manifest.webmanifest`, icons in `site/icons/` (made from the 2017 app's own 300px tile, `legacy/Vraki Language/Assets/Square150x150Logo.scale-200.png`), and a service worker, `site/sw.js`, adapted from Deovandski-repo-template. The worker asks the network first every time, so a new deploy always shows; it uses its saved copy only with no signal. With no signal, a page in another language that you never opened opens in English, if you've visited the English one. It never saves images or video.
 
 **Settings › App** has an **Install app** button when the browser can install the site right now. Otherwise it says how: on Android, open the page in Chrome (links opened from WhatsApp, Instagram or Gmail land in a viewer with no install option); on iPhone or iPad, Share › Add to Home Screen. Inside the installed app it says so. This is separate from the 2017 Windows app on the Microsoft Store.
 
