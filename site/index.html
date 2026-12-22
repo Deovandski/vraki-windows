@@ -311,7 +311,7 @@
           </figure>
         </div>
         <h3 style="margin-top:34px">Version history</h3>
-        <table>
+        <div class="table-scroll"><table>
           <thead><tr><th scope="col">Version</th><th scope="col">Changes</th></tr></thead>
           <tbody>
             <tr><td><strong>1.4</strong></td><td>Fixed issues #2 and #3. The version on the Store today.</td></tr>
@@ -319,13 +319,13 @@
             <tr><td><strong>1.2</strong></td><td>Changed how the current panel and the writable panel are shown.</td></tr>
             <tr><td><strong>1.1</strong></td><td>May 2017. Its sideload package is the only build that survived; it's attached to the <a href="https://github.com/Deovandski/vraki-windows/releases">GitHub release</a> for the record (its certificate expired in 2018, so install from the Store).</td></tr>
           </tbody>
-        </table>
+        </table></div>
       </section>
 
       <section id="how">
         <h2>How the 2017 conversions work</h2>
         <p class="lede">Four building blocks, run in order: Reverse, Shift, Vraki Structure, then Letter Case Fix. Each conversion type is a preset of them. Here's what each does to the app's sample sentence, <em>"Look at my Horse! My horse is amazing! -Gentleman"</em>:</p>
-        <table>
+        <div class="table-scroll"><table>
           <thead><tr><th scope="col">Conversion type</th><th scope="col">Steps</th><th scope="col">Output</th></tr></thead>
           <tbody>
             <tr><td><strong>Default</strong></td><td>Char reverse, shift all by −3, letter case</td><td class="out" translate="no" dir="ltr" data-llms-code>Kxjbiqkbd- !Dkfwxjx pf bpole vj !Bpole vj qx hlli</td></tr>
@@ -333,7 +333,7 @@
             <tr><td><strong>Complex Vraki</strong></td><td>Char + word pair reverse, consonants −10, vowels +2, Vraki structure, letter case</td><td class="out" translate="no" dir="ltr" data-llms-code>Tbi-rg`ldbzhoy- !Itzbiun ug voagf zm !Voagf zm ih yxaa</td></tr>
             <tr><td><strong>Minimal</strong></td><td>Shift all by +1, letter case</td><td class="out" translate="no" dir="ltr" data-llms-code>Mppl bu nz ipstf! Nz ipstf jt bnbajoh! -Hfoumfnbo</td></tr>
           </tbody>
-        </table>
+        </table></div>
         <p class="muted">The full write-up, with the 2017 diagrams for every reverse algorithm and the Vraki structure table, is in <a href="https://github.com/Deovandski/vraki-windows/blob/main/docs/ALGORITHMS.md">docs/ALGORITHMS.md</a>.</p>
       </section>
 

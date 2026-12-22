@@ -23,7 +23,7 @@
 //
 // Change VERSION to throw away everything saved and start over (do it whenever this file's rules change).
 // v2: a translated page that was never saved sends the visitor to its saved English copy (#29).
-const VERSION = 'v2';
+const VERSION = 'v3';
 const SCOPE = new URL(self.registration.scope);
 const PREFIX = `site${SCOPE.pathname}`;         // "site/vraki-windows/": one name per site on a shared origin
 const CACHE = `${PREFIX}${VERSION}`;
@@ -104,6 +104,9 @@ self.addEventListener('message', (event) => {
 async function networkFirst(request, key) {
   const cache = await caches.open(CACHE);
   const network = fetch(request.url, { cache: 'no-cache', credentials: 'same-origin' }).then((res) => {
+    // An address without its last slash (/ja -> /ja/): the browser refuses a redirected answer to a navigation, so
+    // send it to the new address, which also moves the address bar.
+    if (request.mode === 'navigate' && res.redirected) return Response.redirect(res.url, 302);
     if (res.ok) cache.put(key, res.clone());
     return res;
   });
