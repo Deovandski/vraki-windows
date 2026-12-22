@@ -220,8 +220,9 @@
     set("deviceMemory", nav.deviceMemory ? "≥ " + nav.deviceMemory + " GB (rounded by the browser)" : NA);
     var cookies = document.cookie ? document.cookie.split(";").map(function (c) { return c.split("=")[0].trim(); }) : [];
     set("cookies", (navigator.cookieEnabled ? "enabled" : "blocked") + " · " + (cookies.length ? cookies.join(", ") : "none set by this site"));
-    set("local", storageSummary(window.localStorage));
-    set("session", storageSummary(window.sessionStorage));
+    // With storage blocked, only naming localStorage already throws.
+    try { set("local", storageSummary(window.localStorage)); } catch (e) { set("local", NA); }
+    try { set("session", storageSummary(window.sessionStorage)); } catch (e) { set("session", NA); }
     set("screen", screen.width + "×" + screen.height + " · " + screen.colorDepth + "-bit colour" + (screen.orientation ? " · " + screen.orientation.type : ""));
     set("dpr", devicePixelRatio + "×");
     set("scheme", (mq("(prefers-color-scheme: dark)") ? "dark" : "light") + (mq("(prefers-contrast: more)") ? " · more contrast" : ""));

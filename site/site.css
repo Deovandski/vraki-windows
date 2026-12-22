@@ -266,6 +266,8 @@ ul.plain li { margin: 0 0 8px; }
 
 .shots { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 22px; margin-top: 26px; }
 
+/* Long words (German, Italian) can make a table wider than a phone: it scrolls in its own box, not the page. */
+.table-scroll { max-width: 60rem; overflow-x: auto; }
 table { border-collapse: collapse; width: 100%; max-width: 60rem; font-size: calc(16px * var(--scale)); }
 th, td { text-align: left; padding: 11px 14px 11px 0; border-bottom: 1px solid var(--rule); vertical-align: top; }
 th { font-weight: 700; }

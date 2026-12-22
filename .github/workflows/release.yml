@@ -20,9 +20,9 @@ jobs:
   release:
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v7
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
 
-      - uses: actions/setup-node@v7
+      - uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
         with:
           node-version: "22"
 
@@ -31,8 +31,13 @@ jobs:
 
       - name: Work out version
         shell: bash
+        env:
+          INPUT_TAG: ${{ inputs.tag }}   # through the environment, so what's typed there is never run as a command
         run: |
-          tag="${{ inputs.tag }}"
+          tag="$INPUT_TAG"
+          if [ -n "$tag" ] && ! [[ "$tag" =~ ^v[0-9A-Za-z._-]+$ ]]; then
+            echo "::error::\"$tag\" isn't a tag like v1.4.0-legacy."; exit 1
+          fi
           if [ -z "$tag" ]; then tag="${GITHUB_REF_NAME}"; fi
           echo "TAG=${tag}" >> "$GITHUB_ENV"
           echo "VERSION=${tag#v}" >> "$GITHUB_ENV"
@@ -50,14 +55,14 @@ jobs:
           unzip -l "dist/${name}.zip" | tail -n 1
 
       - name: Upload artifact
-        uses: actions/upload-artifact@v7
+        uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
         with:
           name: source
           path: dist/*.zip
 
       - name: Create GitHub Release
         if: startsWith(github.ref, 'refs/tags/') || inputs.tag != ''
-        uses: softprops/action-gh-release@v3
+        uses: softprops/action-gh-release@b8fc24e13ab96efed5a0dd7ec0e96411a26065e3 # v3.1.0
         with:
           tag_name: ${{ env.TAG }}
           target_commitish: ${{ github.sha }}
