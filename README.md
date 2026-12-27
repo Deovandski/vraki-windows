@@ -139,6 +139,8 @@ Like [Deo's LED Matrix Manager](https://github.com/Deovandski/Deo-s-Framework16-
 
 **AI assistance.** The 2026 restoration (repository layout, website, JavaScript port, docs and workflows) was done with help from Claude (Anthropic). The website's translations into 14 languages were written by Claude from the English original; translated pages carry a banner saying so. Commits it contributed to are marked `Co-Authored-By: Claude`. The 2017 code is entirely the original.
 
+**The world map.** Mitsukiven and Feiourm drew the original world map of the series. On top of it, AI was used to change the map's own layers, so that it has a spring, a fall, a winter and snowy days, and above all to turn one season into the next. No image model was used, and the original map is unchanged. How and why is in [The Writers' Room](https://www.husbandoutworld.com/writers-room/#seasons).
+
 **Contributions.** Every issue, pull request or suggested code from anyone other than Deovandski is flagged (the `needs-deo-interview` label) for him to talk with you first. Nobody, human or agent, runs its code until he has reviewed and approved it.
 
 ## License
