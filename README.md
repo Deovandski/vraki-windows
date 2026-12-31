@@ -9,7 +9,7 @@
 
 Vraki began as this small Windows app that reversed, shifted and restructured English until it read like a new language. It went on to become the writing of the [#HusbandOutWorld](https://www.husbandoutworld.com/) series, with its own [typeface](#the-vraki-typeface), written **1:1 with English**. Modernizing the app around that idea is the next step for this repository.
 
-**Website:** https://deovandski.github.io/vraki-windows/ (also in 中文 · 日本語 · Português · Español · العربية · 한국어 · Bahasa Melayu · ไทย · Deutsch · Tiếng Việt · Italiano · Français · हिन्दी · Bahasa Indonesia, AI-translated) · **Microsoft Store:** [Vraki Language](https://apps.microsoft.com/detail/9P41XHS4HMLX) · **Source download:** [latest release](https://github.com/Deovandski/vraki-windows/releases/latest)
+**Website:** https://vraki.husbandoutworld.com/ (also in 中文 · 日本語 · Português · Español · العربية · 한국어 · Bahasa Melayu · ไทย · Deutsch · Tiếng Việt · Italiano · Français · हिन्दी · Bahasa Indonesia, AI-translated) · **Microsoft Store:** [Vraki Language](https://apps.microsoft.com/detail/9P41XHS4HMLX) · **Source download:** [latest release](https://github.com/Deovandski/vraki-windows/releases/latest)
 
 <p align="center">
   <img src="docs/media/screenshot-v1.3-1.png" alt="The 2017 app: Text panel with an English sentence, Settings pane open" width="760">
@@ -41,7 +41,7 @@ This app is where the writing first went digital, back in 2017.
 
 How every step works, with the original 2017 diagrams: **[docs/ALGORITHMS.md](docs/ALGORITHMS.md)**.
 
-**Try it without Windows:** the [website](https://deovandski.github.io/vraki-windows/#try) runs a line-by-line JavaScript port of the 2017 code, checked against the app's own output (`node tools/test-vraki-2017.js`).
+**Try it without Windows:** the [website](https://vraki.husbandoutworld.com/#try) runs a line-by-line JavaScript port of the 2017 code, checked against the app's own output (`node tools/test-vraki-2017.js`).
 
 ## Version history (2017)
 
@@ -97,7 +97,7 @@ The website can be installed as an app (Android, iPhone/iPad, Chrome and Edge on
 
 ## Stats for nerds
 
-**Settings › DEBUG** opens [`/debug/`](https://deovandski.github.io/vraki-windows/debug/), a black page where a terminal types out what the build and your browser know: the code (commit, pull request, workflow run, tools), the site (pages, files, languages, offline worker), the 2017 Windows app (latest release, Store listing, the Vraki typeface), your browser and device, the network, page timings, and how much of each language is translated. It isn't indexed (`noindex`, and left out of the sitemap and `llms.txt`), and it saves and sends nothing. Build facts come from `stats.json`, written by `tools/stats.mjs` after the build. Same standard as Deovandski-repo-template#19.
+**Settings › DEBUG** opens [`/debug/`](https://vraki.husbandoutworld.com/debug/), a black page where a terminal types out what the build and your browser know: the code (commit, pull request, workflow run, tools), the site (pages, files, languages, offline worker), the 2017 Windows app (latest release, Store listing, the Vraki typeface), your browser and device, the network, page timings, and how much of each language is translated. It isn't indexed (`noindex`, and left out of the sitemap and `llms.txt`), and it saves and sends nothing. Build facts come from `stats.json`, written by `tools/stats.mjs` after the build. Same standard as Deovandski-repo-template#19.
 
 ## Reusable components
 
@@ -114,14 +114,14 @@ UI built to be copied into Deovandski's other repos (see "Build reusable compone
 
 ## Files for AI tools and search engines
 
-The build (`node tools/i18n.mjs build`) also writes plain-text copies of the website, because many AI tools and fetchers can't read the page itself: some block `*.github.io`, most don't run JavaScript, and they drop hidden content and `#fragments`. Same idea as the [Deovandski site](https://deovandski.github.io/Deovandski/llms.txt) and HusbandOutWorld.
+The build (`node tools/i18n.mjs build`) also writes plain-text copies of the website, because many AI tools and fetchers can't read the page itself: most don't run JavaScript, and they drop hidden content and `#fragments`. Same idea as the [Deovandski site](https://deovandski.github.io/Deovandski/llms.txt) and HusbandOutWorld.
 
 | File | What it is |
 |---|---|
-| [`llms.txt`](https://deovandski.github.io/vraki-windows/llms.txt) | An index, following [llmstxt.org](https://llmstxt.org/): what the app is, and links to everything below, the related sites and each language |
-| [`index.md`](https://deovandski.github.io/vraki-windows/index.md) | The English page as Markdown. Text shown in the Vraki typeface is written as `[Vraki typeface: …]`, so a reader knows it's English letters, not words |
-| [`llms-full.txt`](https://deovandski.github.io/vraki-windows/llms-full.txt) | The same text in one plain-text file, with the summary on top |
-| [`sitemap.xml`](https://deovandski.github.io/vraki-windows/sitemap.xml) | The English page, every language translated enough to offer (90%), and the files above |
+| [`llms.txt`](https://vraki.husbandoutworld.com/llms.txt) | An index, following [llmstxt.org](https://llmstxt.org/): what the app is, and links to everything below, the related sites and each language |
+| [`index.md`](https://vraki.husbandoutworld.com/index.md) | The English page as Markdown. Text shown in the Vraki typeface is written as `[Vraki typeface: …]`, so a reader knows it's English letters, not words |
+| [`llms-full.txt`](https://vraki.husbandoutworld.com/llms-full.txt) | The same text in one plain-text file, with the summary on top |
+| [`sitemap.xml`](https://vraki.husbandoutworld.com/sitemap.xml) | The English page, every language translated enough to offer (90%), and the files above. `robots.txt` names it |
 
 The page's head links the Markdown files with `rel="alternate"`, and the footer links them too. The page decides what goes in: `data-llms-skip` leaves an element out (the interactive converter, the typing box), `data-llms-note` says what was there instead, and `data-llms-code` writes sample output as code. See the top of `tools/llms.mjs`, which is written to be copied into other repos as-is.
 

@@ -2,7 +2,7 @@
 
 ![Vraki](media/VrakiGithubTitle.png)
 
-This is the original 2017 write-up from the app's README, kept as it was written (image paths updated). The code it describes is in [`legacy/Vraki Language/MainPage.xaml.cs`](../legacy/Vraki%20Language/MainPage.xaml.cs), and a line-by-line JavaScript port runs on the [website](https://deovandski.github.io/vraki-windows/#try).
+This is the original 2017 write-up from the app's README, kept as it was written (image paths updated). The code it describes is in [`legacy/Vraki Language/MainPage.xaml.cs`](../legacy/Vraki%20Language/MainPage.xaml.cs), and a line-by-line JavaScript port runs on the [website](https://vraki.husbandoutworld.com/#try).
 
 > The 2017 app treated Vraki as a cipher: reverse, shift and restructure English text until it looks like a new language. The modern direction is different: Vraki is written 1:1 with English, letter for letter, in the [Vraki typeface](https://github.com/Deovandski/HusbandOutWorld/tree/main/Logo%20and%20Font). See the [README](../README.md#the-vraki-typeface).
 

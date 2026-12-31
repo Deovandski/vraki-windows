@@ -3,10 +3,11 @@
 import assert from 'node:assert/strict';
 import fs from 'node:fs';
 import path from 'node:path';
+import { BASE_URL } from './i18n.mjs';
 
 const out = process.argv[2] || '_site';
 const read = (f) => fs.readFileSync(path.join(out, f), 'utf8');
-const ROOT = 'https://deovandski.github.io/vraki-windows';
+const ROOT = BASE_URL;
 
 const llms = read('llms.txt');
 assert.match(llms, /^# .+\n\n> /, 'llms.txt starts with a title and a summary (llmstxt.org)');
@@ -30,4 +31,5 @@ for (const u of urls) assert.ok(u.startsWith(`${ROOT}/`), `sitemap URL is on thi
 
 const html = read('index.html');
 assert.match(html, /<link rel="alternate" type="text\/markdown" href="llms.txt"/, 'the page links llms.txt in its head');
+if (new URL(`${ROOT}/`).pathname === '/') assert.match(read('robots.txt'), new RegExp(`^Sitemap: ${ROOT}/sitemap\\.xml$`, 'm'), 'robots.txt names the sitemap');
 console.log(`AI files OK: index.md ${md.length} chars, sitemap ${urls.length} URLs`);

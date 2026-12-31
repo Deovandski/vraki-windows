@@ -11,11 +11,10 @@ import { execFileSync } from 'node:child_process';
 import fs from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
-import { languageStats } from './i18n.mjs';
+import { BASE_URL, languageStats } from './i18n.mjs';
 
 const ROOT = path.dirname(path.dirname(fileURLToPath(import.meta.url)));
 const OUT = path.resolve(ROOT, process.argv[2] || '_site');
-const SITE_URL = 'https://deovandski.github.io/vraki-windows';
 const env = process.env;
 const readJson = (p) => { try { return JSON.parse(fs.readFileSync(p, 'utf8')); } catch { return null; } };
 const git = (...args) => {
@@ -74,7 +73,7 @@ for (const f of fs.readdirSync(OUT, { recursive: true })) {
 }
 const swVersion = fs.readFileSync(path.join(ROOT, 'site', 'sw.js'), 'utf8').match(/const VERSION = '([^']+)'/)?.[1] ?? null;
 const site = {
-  url: SITE_URL,
+  url: BASE_URL,
   pages: i18n.english.pages,
   languages: i18n.languages.length + 1,
   files, bytes,
