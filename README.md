@@ -7,9 +7,9 @@
 > **Originally from 2017, resurrected for historical purposes.**
 > The app in [`legacy/`](legacy/) is the Universal Windows Platform app published on the Microsoft Store in 2017. Its C# and XAML are unchanged; it lives here as a record of where Vraki started.
 
-Vraki began as this small Windows app that reversed, shifted and restructured English until it read like a new language. It went on to become the writing of the [#HusbandOutWorld](https://www.husbandoutworld.com/) series, with its own [typeface](#the-vraki-typeface), written **1:1 with English**. Modernizing the app around that idea is the next step for this repository.
+Vraki began as this small Windows app that reversed, shifted and restructured English until it read like a new language. It went on to become the writing of the [#HusbandOutWorld](https://www.husbandoutworld.com/) series, with its own [typeface](#the-vraki-typeface), written **1:1 with English**.
 
-**Website:** https://vraki.husbandoutworld.com/ (also in 中文 · 日本語 · Português · Español · العربية · 한국어 · Bahasa Melayu · ไทย · Deutsch · Tiếng Việt · Italiano · Français · हिन्दी · Bahasa Indonesia, AI-translated) · **Microsoft Store:** [Vraki Language](https://apps.microsoft.com/detail/9P41XHS4HMLX) · **Source download:** [latest release](https://github.com/Deovandski/vraki-windows/releases/latest)
+**Website:** https://vraki.husbandoutworld.com/ (also in 中文 · 日本語 · Português · Español · العربية · 한국어 · Bahasa Melayu · ไทย · Deutsch · Tiếng Việt · Italiano · Français · हिन्दी · Bahasa Indonesia, AI-translated) · **Microsoft Store:** [Vraki Language](https://apps.microsoft.com/detail/9P41XHS4HMLX)
 
 <p align="center">
   <img src="docs/media/screenshot-v1.3-1.png" alt="The 2017 app: Text panel with an English sentence, Settings pane open" width="760">
@@ -50,7 +50,7 @@ How every step works, with the original 2017 diagrams: **[docs/ALGORITHMS.md](do
 | 1.4 | Fixed issues #2 and #3. |
 | 1.3 | Changed the header image to support VisualStates, and updated the GitHub links. |
 | 1.2 | Changed how the current panel and the writable panel are shown. |
-| 1.1 | May 2017. The only built package that survived is this version: it's attached to the [v1.4.0-legacy release](https://github.com/Deovandski/vraki-windows/releases) for the record. Its certificate expired in 2018, so install from the Store instead. |
+| 1.1 | May 2017. |
 
 ## The Vraki typeface
 
@@ -87,7 +87,7 @@ content/i18n/            the website's translations, one folder per language (wr
 tools/                   tests; i18n.mjs builds the translated site, llms.mjs the files for AI tools, stats.mjs stats.json
 ```
 
-Docs: [How the conversions work](docs/ALGORITHMS.md) · [Microsoft Store](docs/STORE.md) · [Releasing](docs/RELEASING.md) · [Privacy](PRIVACY.md) · [Security](SECURITY.md)
+Docs: [How the conversions work](docs/ALGORITHMS.md) · [Microsoft Store](docs/STORE.md) · [Privacy](PRIVACY.md) · [Security](SECURITY.md)
 
 ## Installable app
 
@@ -97,7 +97,7 @@ The website can be installed as an app (Android, iPhone/iPad, Chrome and Edge on
 
 ## Stats for nerds
 
-**Settings › DEBUG** opens [`/debug/`](https://vraki.husbandoutworld.com/debug/), a black page where a terminal types out what the build and your browser know: the code (commit, pull request, workflow run, tools), the site (pages, files, languages, offline worker), the 2017 Windows app (latest release, Store listing, the Vraki typeface), your browser and device, the network, page timings, and how much of each language is translated. It isn't indexed (`noindex`, and left out of the sitemap and `llms.txt`), and it saves and sends nothing. Build facts come from `stats.json`, written by `tools/stats.mjs` after the build. Same standard as Deovandski-repo-template#19.
+**Settings › DEBUG** opens [`/debug/`](https://vraki.husbandoutworld.com/debug/), a black page where a terminal types out what the build and your browser know: the code (commit, pull request, workflow run, tools), the site (pages, files, languages, offline worker), the 2017 Windows app (its last version, Store listing, the Vraki typeface), your browser and device, the network, page timings, and how much of each language is translated. It isn't indexed (`noindex`, and left out of the sitemap and `llms.txt`), and it saves and sends nothing. Build facts come from `stats.json`, written by `tools/stats.mjs` after the build. Same standard as Deovandski-repo-template#19.
 
 ## Reusable components
 

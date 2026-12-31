@@ -18,7 +18,7 @@ In 2017 this was done by hand (a `Note.txt` beside the Store files said to run `
 
 ## Building a Store package of the 2017 app
 
-You only need this to resubmit the legacy app. The planned modern app will get its own packaging, like the LED Matrix Manager's `tools/Build-StorePackage.ps1`.
+You only need this to resubmit the legacy app.
 
 1. Open `legacy/Vraki Language.sln` in Visual Studio with the **Universal Windows Platform development** workload (see [`legacy/README.md`](../legacy/README.md)).
 2. **Project › Publish › Associate App with the Store…**, sign in, and pick *Vraki Language*. Visual Studio writes the Store identity into `Package.appxmanifest` and creates `Package.StoreAssociation.xml` (ignored).

@@ -3,7 +3,7 @@
 // Ported from Deovandski-repo-template's tools/stats.ts (Deovandski-repo-template#19); `app` is this repo's own.
 //   code   which commit and pull request this build came from, when, and with which tools
 //   site   pages, languages, files and size of what gets deployed
-//   app    the 2017 Windows app: latest release, Store listing, the Vraki typeface, the converter port
+//   app    the 2017 Windows app: its last version, Store listing, the Vraki typeface, the converter port
 //   i18n   how much of each language is translated (the same counting as `node tools/i18n.mjs status`)
 // Commit, branch, pull request and repository are left out when the repo is private (GitHub Actions says so in its
 // event file); a local build reads them from git.
@@ -82,16 +82,10 @@ const site = {
 };
 
 // ---------------------------------------------------------------- the Windows app (this repo's own)
-// Latest release: the newest docs/release-notes/v*.md (packaging/ only holds the Store identity example; the committed
-// manifest carries the development identity, so its version isn't the Store's).
-const notes = fs.readdirSync(path.join(ROOT, 'docs', 'release-notes')).filter((f) => /^v.+\.md$/.test(f))
-  .sort((a, b) => a.localeCompare(b, 'en', { numeric: true }));
-const release = notes.at(-1)?.replace(/\.md$/, '') ?? null;
 const font = 'VrakiHusbandOutWorldSeries-Rg.woff2';
 const fontPath = path.join(ROOT, 'site', 'fonts', font);
 const app = {
-  release,
-  releaseNotes: release && repoUrl && !isPrivate ? `${repoUrl}/blob/main/docs/release-notes/${release}.md` : null,
+  version: '1.4',   // the last one, from 2017. The committed manifest has the development identity, so its version isn't the Store's
   storeId: '9P41XHS4HMLX',
   storeUrl: 'https://apps.microsoft.com/detail/9P41XHS4HMLX',
   legacy: 'UWP for Windows 10, C# + XAML, in legacy/ (unchanged since 2017)',

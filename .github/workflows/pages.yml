@@ -5,7 +5,7 @@ name: Website
 on:
   push:
     branches: [main]
-    paths: ["site/**", "content/i18n/**", "tools/address.mjs", "tools/i18n.mjs", "tools/llms.mjs", "tools/stats.mjs", "tools/test-*", "docs/release-notes/**", "package.json", "package-lock.json", ".github/workflows/pages.yml"]
+    paths: ["site/**", "content/i18n/**", "tools/address.mjs", "tools/i18n.mjs", "tools/llms.mjs", "tools/stats.mjs", "tools/test-*", "package.json", "package-lock.json", ".github/workflows/pages.yml"]
   workflow_dispatch:
 
 permissions:

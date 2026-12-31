@@ -46,5 +46,5 @@ for (const f of ['sitemap.xml', 'llms.txt', 'llms-full.txt', 'index.md']) assert
 
 const stats = JSON.parse(read('stats.json'));
 assert.ok(stats.code.builtAt && stats.site.files > 0 && stats.i18n.languages.length === langs.length, 'stats.json has code, site and languages');
-assert.ok(stats.app.release && stats.app.storeId, 'stats.json has the Windows app');
+assert.ok(stats.app.version && stats.app.storeId, 'stats.json has the Windows app');
 console.log(`Site OK: ${2 * (langs.length + 1)} pages checked, stats.json ${stats.site.files} files`);
