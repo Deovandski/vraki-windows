@@ -22,7 +22,7 @@ Deovandski always dreamed of coming up with a language. As a child he doodled th
 He didn't expect it to grow into an entire world with extensive lore, and from there into several stories:
 
 - **[A Husband Out of This World](https://www.husbandoutworld.com/)**, published as the **#HusbandOutWorld** light novel series. It opens on Paulin 14th, 1039 A.G. (After Ganyrami, the Vraki calendar's count from the year Ganyrami fell), when Harry is summoned out of our world into the world of Vraki, in the Prosperity Treaty era, the long peace that followed the overthrow of the old kingdoms.
-- **[Vraki West March Campaign](https://westmarch.husbandoutworld.com/)**, an open-table, West Marches-style D&D 5e campaign set in the same world in the 1040s A.G., with lore summaries, quests, stat blocks and ready-made adventurers.
+- **[Vraki West March Campaign](https://deovandski.github.io/Vraki-West-March-Campaign-D-D/)**, an open-table, West Marches-style D&D 5e campaign set in the same world in the 1040s A.G., with lore summaries, quests, stat blocks and ready-made adventurers.
 
 This app is where the writing first went digital, back in 2017.
 
