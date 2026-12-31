@@ -14,9 +14,10 @@
 //
 // Store layout (content/i18n/<lang>/)
 //   meta.json         the language's name, <html lang>, direction and the banner
-//   glossary.json     how names and recurring terms are written in this language (read by whoever translates)
 //   _shared.json      segments in the header, footer and Settings dialog (and any on 5+ pages)
 //   pages/<page>.json everything else, one file per page: {"<hash>": {"en": "<English HTML>", "t": "<translation>"}}
+// How names and recurring terms are written, and the rules every project shares, are in Vraki Atlas:
+// https://atlas.husbandoutworld.com/translations/ (whoever translates reads them there).
 //
 // Command line
 //   node tools/i18n.mjs build [--out _site]         copy site/ to _site/ and write /<lang>/ versions of every page,
@@ -414,6 +415,9 @@ function cmdStatus() {
   }
 }
 
+/** The rules and the glossaries that every project of #HusbandOutWorld shares. Nobody edits them here. */
+const ATLAS = 'https://raw.githubusercontent.com/Deovandski/vraki-atlas/main/translations/';
+
 function cmdTodo(args) {
   if (!args.lang) die('todo needs --lang <code>');
   const segs = inventory();
@@ -428,9 +432,10 @@ function cmdTodo(args) {
   }
   process.stdout.write(JSON.stringify({
     lang: args.lang,
-    glossary: `content/i18n/${args.lang}/glossary.json`,
+    glossary: `${ATLAS}glossary/${args.lang}.json`,
+    shared_rules: `${ATLAS}rules.json`,
     rules: 'Translate "en" into "t". Keep every HTML tag and attribute exactly (only translate visible text and alt/title/aria-label text). ' +
-      'Write names as glossary.json says. Leave "t" empty to skip.',
+      'Read "glossary" and "shared_rules" (Vraki Atlas) first: names are written as the glossary spells them. Leave "t" empty to skip.',
     items,
   }, null, 1) + '\n');
   console.error(`${items.length} segments, ${items.reduce((n, i) => n + textWords(i.en), 0)} words`);
