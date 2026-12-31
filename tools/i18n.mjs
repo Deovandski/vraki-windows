@@ -38,7 +38,9 @@ import { writeAiFiles } from './llms.mjs';
 const ROOT = path.dirname(path.dirname(fileURLToPath(import.meta.url)));
 const SRC = path.join(ROOT, 'site');
 const STORE = path.join(ROOT, 'content', 'i18n');
-const BASE_URL = 'https://deovandski.github.io/vraki-windows';
+/** The site's address. Every link on the pages is relative, so this and the head of site/index.html and
+ *  site/debug/index.html (canonical, og:image) are the only places that name it: tools/address.mjs changes them together. */
+export const BASE_URL = 'https://vraki.husbandoutworld.com';
 
 const SKIP_TAGS = new Set(['SCRIPT', 'STYLE', 'SVG', 'NOSCRIPT', 'TEMPLATE', 'CODE', 'PRE', 'TEXTAREA']);
 const ATTRS = ['alt', 'title', 'aria-label', 'placeholder'];

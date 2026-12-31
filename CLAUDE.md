@@ -67,6 +67,9 @@ The site has two pages: `site/index.html` and `site/debug/index.html`. Everythin
 - **A new page** goes in its own folder (`site/<name>/index.html`) with `data-root="../"` and `data-page="<name>/"` on `<html>`, links to files as `../site.css` and to pages as `../#try`, and empty `data-shared` blocks. The build makes `/<lang>/<name>/` for every language; links to pages stay inside the language, links to files point back at the one copy.
 - The converter's own script words are in `#converter-strings` (home page only).
 
+## The site's address
+The address is vraki.husbandoutworld.com (Deovandski, 2026-12-30), set under Settings › Pages › Custom domain. It is written in `BASE_URL` (`tools/i18n.mjs`) and in the head of the two English pages; every other link inside the site is relative. The Website workflow asks GitHub where the site lives and `tools/address.mjs` puts that into its build copy, so the site is right wherever GitHub serves it. After changing the custom domain, run that workflow again.
+
 ## Loading screen (pixel loader)
 Every page opens behind a full-screen cover (#15, from Deovandski/Deovandski#337): Peeta, drawn in pixels, under a bubble saying "Please wait a sec". It lifts once the page's scripts have run and the fonts are in (at most 1.5 s of waiting for fonts, never more than 8 s in all), so visitors never see the half-drawn page.
 - **Where:** the `data-shared="loader"` block, first thing in `<body>` of `index.html`, followed by `pixel-sprites.js` and `pixel-loader.js` as plain scripts (not `defer`), so the cover is up before anything else is drawn. Another page writes `<div data-shared="loader"></div>` and the same two scripts, and links `pixel-loader.css`.

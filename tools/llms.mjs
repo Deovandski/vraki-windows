@@ -6,6 +6,7 @@
 //   _site/llms-full.txt   the whole English page as plain text, in one file
 //   _site/index.md        the English page as Markdown
 //   _site/sitemap.xml     the English page, each language that is translated enough, and the files above
+//   _site/robots.txt      names the sitemap (only for a site at the top of its address)
 //
 // The page decides what goes in:
 //   data-llms-skip              leave this element out (interactive widgets, decorations)
@@ -22,7 +23,7 @@
 //
 // Usage:
 //   import { writeAiFiles } from './llms.mjs';
-//   writeAiFiles({ out: '_site', page: 'index.html', root: 'https://deovandski.github.io/vraki-windows',
+//   writeAiFiles({ out: '_site', page: 'index.html', root: 'https://vraki.husbandoutworld.com',
 //     title, summary, details, sections, languages: [{ code, name, url }] });
 import fs from 'node:fs';
 import path from 'node:path';
@@ -181,8 +182,6 @@ export function writeAiFiles(o) {
   }
   fs.writeFileSync(path.join(o.out, 'llms.txt'), index.join('\n'));
 
-  // A project site's robots.txt is ignored (crawlers read the domain root), so submit this sitemap
-  // in Google Search Console and Bing Webmaster Tools instead.
   const urls = [pageUrl, ...(o.languages ?? []).map((l) => l.url), `${o.root}/llms.txt`, `${o.root}/llms-full.txt`, `${o.root}/index.md`];
   fs.writeFileSync(path.join(o.out, 'sitemap.xml'), [
     '<?xml version="1.0" encoding="UTF-8"?>',
@@ -190,5 +189,8 @@ export function writeAiFiles(o) {
     ...urls.map((u) => `  <url><loc>${xmlEsc(u)}</loc></url>`),
     '</urlset>', '',
   ].join('\n'));
+  // robots.txt names the sitemap. Crawlers only read one at the top of an address, so a site in a folder
+  // (<user>.github.io/<repo>/) gets none: submit its sitemap in Google Search Console and Bing Webmaster Tools instead.
+  if (new URL(`${o.root}/`).pathname === '/') fs.writeFileSync(path.join(o.out, 'robots.txt'), `User-agent: *\nAllow: /\n\nSitemap: ${o.root}/sitemap.xml\n`);
   return { markdownChars: md.length, sitemapUrls: urls.length };
 }

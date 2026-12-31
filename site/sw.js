@@ -18,14 +18,15 @@
 // done another way). The template shows the English copy at the translated address, but pages here use relative links
 // (site.css, data-root="./"), which only work at their own address. The mark tells the head script in index.html not to
 // send the visitor back to the translated page.
-// Every address the worker handles is under its scope (/vraki-windows/), so on the shared deovandski.github.io
-// address it never touches the other repos' sites, and its saved files are named after that path.
+// Every address the worker handles is under its scope, so on a shared address like github.io it never touches the
+// other repos' sites, and its saved files are named after that path.
 //
 // Change VERSION to throw away everything saved and start over (do it whenever this file's rules change).
 // v2: a translated page that was never saved sends the visitor to its saved English copy (#29).
-const VERSION = 'v3';
+// v4: when an address has moved, the browser follows the move by itself.
+const VERSION = 'v4';
 const SCOPE = new URL(self.registration.scope);
-const PREFIX = `site${SCOPE.pathname}`;         // "site/vraki-windows/": one name per site on a shared origin
+const PREFIX = `site${SCOPE.pathname}`;         // "site/", or "site/<repo>/" on a shared origin: one name per site
 const CACHE = `${PREFIX}${VERSION}`;
 const HOME = SCOPE.href;
 const EXTRA = ['manifest.webmanifest', 'icons/icon-192.png', 'icons/icon-512.png', 'icons/icon-maskable-512.png',
@@ -103,10 +104,10 @@ self.addEventListener('message', (event) => {
  *  A navigation request can't be copied with new options, so it is fetched again by its address. */
 async function networkFirst(request, key) {
   const cache = await caches.open(CACHE);
-  const network = fetch(request.url, { cache: 'no-cache', credentials: 'same-origin' }).then((res) => {
-    // An address without its last slash (/ja -> /ja/): the browser refuses a redirected answer to a navigation, so
-    // send it to the new address, which also moves the address bar.
-    if (request.mode === 'navigate' && res.redirected) return Response.redirect(res.url, 302);
+  // A page that is somewhere else (/ja -> /ja/, or a site that moved): the browser refuses an answer that the worker
+  // fetched through a redirect, so it gets the redirect itself ('manual') and goes there on its own.
+  const redirect = request.mode === 'navigate' ? 'manual' : 'follow';
+  const network = fetch(request.url, { cache: 'no-cache', credentials: 'same-origin', redirect }).then((res) => {
     if (res.ok) cache.put(key, res.clone());
     return res;
   });
