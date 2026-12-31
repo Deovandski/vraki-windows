@@ -23,7 +23,7 @@
       ["Offline worker", "sw"], ["Saved copies", "caches"], ["App mode", "display"],
     ] },
     { title: "WINDOWS APP", rows: [
-      ["Latest release", "winRelease"], ["Microsoft Store", "store"], ["2017 source", "legacy"], ["Vraki typeface", "typeface"],
+      ["Last version", "winVersion"], ["Microsoft Store", "store"], ["2017 source", "legacy"], ["Vraki typeface", "typeface"],
       ["Converter port", "converter"],
     ] },
     { title: "RUNTIME", rows: [
@@ -129,7 +129,7 @@
     var res = await timeout(fetch(ROOT + "stats.json", { cache: "no-cache" }));
     var stats = res && res.ok ? await res.json() : null;
     if (!stats) {
-      ["repo", "build", "winRelease", "i18nSummary"].forEach(function (k) { set(k, word("noStats")); });
+      ["repo", "build", "winVersion", "i18nSummary"].forEach(function (k) { set(k, word("noStats")); });
       return;
     }
     var code = stats.code, site = stats.site, app = stats.app, i18n = stats.i18n;
@@ -153,7 +153,7 @@
     if (sw && site.serviceWorker) sw.setAttribute("data-version", site.serviceWorker);
 
     if (app) {
-      set("winRelease", app.release ? app.release + (app.releaseNotes ? " (release notes)" : "") : NA, app.releaseNotes);
+      set("winVersion", app.version ? app.version + " (2017)" : NA);
       set("store", app.storeId ? app.storeId + " · Microsoft Store" : NA, app.storeUrl);
       set("legacy", app.legacy || NA, app.legacyUrl);
       set("typeface", app.typeface ? app.typeface.file + " · " + bytes(app.typeface.bytes) + " · own license (not MIT)" : NA, app.typeface && app.typeface.licenseUrl);
