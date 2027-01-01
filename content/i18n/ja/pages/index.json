@@ -35,6 +35,10 @@
   "en": "Your Language and Text size choices are saved in this browser only, so the site remembers them next time. They never leave your device.",
   "t": "「言語」と「文字サイズ」の選択はこのブラウザにだけ保存され、次回も覚えておけるようにしています。あなたの端末の外に出ることはありません。"
  },
+ "0d9ab6e29e96": {
+  "en": "May 2017.",
+  "t": "2017 年 5 月。"
+ },
  "0efb2d6b3410": {
   "en": "Chars Shift Configuration",
   "t": "文字シフトの設定"
@@ -135,6 +139,10 @@
   "en": "Try the 2017 converter",
   "t": "2017 年のコンバーターを試す"
  },
+ "41194e5bb5c7": {
+  "en": "MIT-licensed. The repository keeps the 2017 app intact.",
+  "t": "MIT ライセンス。リポジトリは 2017 年のアプリをそのまま残しています。"
+ },
  "41e10583cc30": {
   "en": "<a href=\"https://github.com/Deovandski/HusbandOutWorld/tree/main/Legacy/Behind%20The%20Scenes/Logo%20and%20Font\">Deovandski/HusbandOutWorld › Logo and Font</a>: <code>VrakiHusbandOutWorldSeries-Rg</code> as <code>.otf</code>, <code>.ttf</code> and <code>.woff2</code>, plus the reference sheet.",
   "t": "<a href=\"https://github.com/Deovandski/HusbandOutWorld/tree/main/Legacy/Behind%20The%20Scenes/Logo%20and%20Font\">Deovandski/HusbandOutWorld › Logo and Font</a>：<code>VrakiHusbandOutWorldSeries-Rg</code> の <code>.otf</code>、<code>.ttf</code>、<code>.woff2</code> と参考シート。"
@@ -151,9 +159,9 @@
   "en": "Output",
   "t": "出力"
  },
- "509a0c11c170": {
-  "en": "To open the 2017 project you need Visual Studio with the Universal Windows Platform workload; see <a href=\"https://github.com/Deovandski/vraki-windows/blob/main/legacy/README.md\">legacy/README.md</a>. Downloads of the source are on the <a href=\"https://github.com/Deovandski/vraki-windows/releases/latest\">releases page</a>.",
-  "t": "2017 年のプロジェクトを開くには、ユニバーサル Windows プラットフォームのワークロードを入れた Visual Studio が必要です。<a href=\"https://github.com/Deovandski/vraki-windows/blob/main/legacy/README.md\">legacy/README.md</a> をご覧ください。ソースのダウンロードは<a href=\"https://github.com/Deovandski/vraki-windows/releases/latest\">リリースページ</a>にあります。"
+ "5692d96eca3b": {
+  "en": "To open the 2017 project you need Visual Studio with the Universal Windows Platform workload; see <a href=\"https://github.com/Deovandski/vraki-windows/blob/main/legacy/README.md\">legacy/README.md</a>.",
+  "t": "2017 年のプロジェクトを開くには、ユニバーサル Windows プラットフォームのワークロードを入れた Visual Studio が必要です。<a href=\"https://github.com/Deovandski/vraki-windows/blob/main/legacy/README.md\">legacy/README.md</a> をご覧ください。"
  },
  "5c5e4fddede4": {
   "en": "Switch direction. Currently converting text to Vraki.",
@@ -170,6 +178,10 @@
  "67035439a32a": {
   "en": "The Vraki alphabet, upper case",
   "t": "ヴラキのアルファベット（大文字）"
+ },
+ "678b52c438e3": {
+  "en": "Since then, Vraki has become the writing system of the #HusbandOutWorld series, written <strong>1:1 with English</strong>: one Vraki glyph per English letter, instead of the 2017 app's reversing and shifting.",
+  "t": "その後ヴラキは #HusbandOutWorld シリーズの文字体系となり、<strong>英語と 1 対 1</strong> で書かれるようになりました。2017 年のアプリのように反転やずらしをするのではなく、英語の 1 文字につきヴラキの字形が 1 つです。"
  },
  "6882ba4c8aa6": {
   "en": "Fixed issues #2 and #3. The version on the Store today.",
@@ -263,10 +275,6 @@
   "en": "Vraki is English with a different skin: same alphabet, same order, same words. Type in English and it's written in Vraki.",
   "t": "ヴラキは見た目の違う英語です。同じアルファベット、同じ順序、同じ単語。英語で入力すれば、ヴラキで書かれます。"
  },
- "a6b8067f62d4": {
-  "en": "Since then, Vraki has become the writing system of the #HusbandOutWorld series, written <strong>1:1 with English</strong>: one Vraki glyph per English letter, instead of the 2017 app's reversing and shifting. A modern version built around that idea is the next step for this repository.",
-  "t": "その後ヴラキは #HusbandOutWorld シリーズの文字体系となり、<strong>英語と 1 対 1</strong> で書かれるようになりました。2017 年のアプリのように反転やずらしをするのではなく、英語の 1 文字につきヴラキの字形が 1 つです。この考え方に基づく新しいバージョンが、このリポジトリの次のステップです。"
- },
  "a6cb354b5f2a": {
   "en": "Vraki Language, a 2017 Windows app that turns English into Vraki, the writing behind the #HusbandOutWorld series. Resurrected for historical purposes, with the Vraki typeface and a working 2017 converter in your browser.",
   "t": "Vraki Language は、英語をヴラキに変える 2017 年の Windows アプリです。ヴラキは #HusbandOutWorld シリーズの文字です。歴史的な記録として復活させ、ヴラキ書体と、ブラウザで動く 2017 年のコンバーターを添えました。"
@@ -326,10 +334,6 @@
  "bcf7b1111733": {
   "en": "Opens on Paulin 14th, 1039 A.G. (After Ganyrami, the Vraki calendar's count from the year Ganyrami fell), when Harry is summoned out of our world into the world of Vraki, in the Prosperity Treaty era, the long peace that followed the overthrow of the old kingdoms.",
   "t": "物語はパウリン14日、1039 A.G.（ガニラミ紀元。ガニラミが滅んだ年から数えるヴラキの暦）に始まります。繁栄条約の時代、古い王国が倒されたあとに続いた長い平和のなか、ハリーは私たちの世界からヴラキの世界へと召喚されます。"
- },
- "bd1c365d9b88": {
-  "en": "May 2017. Its sideload package is the only build that survived; it's attached to the <a href=\"https://github.com/Deovandski/vraki-windows/releases\">GitHub release</a> for the record (its certificate expired in 2018, so install from the Store).",
-  "t": "2017 年 5 月。残っている唯一のビルドがこのサイドロード用パッケージで、記録として <a href=\"https://github.com/Deovandski/vraki-windows/releases\">GitHub のリリース</a>に添付しています（証明書は 2018 年に期限切れのため、インストールは Store から）。"
  },
  "bd1cf21678f6": {
   "en": "Installed! Open it from your home screen or app list.",
@@ -438,10 +442,6 @@
  "e47983e40a6b": {
   "en": "Conversion type",
   "t": "変換タイプ"
- },
- "e8083ad0cf19": {
-  "en": "MIT-licensed. The repository keeps the 2017 app intact and leaves room for the modern one.",
-  "t": "MIT ライセンス。リポジトリは 2017 年のアプリをそのまま残し、新しいアプリのための場所も空けています。"
  },
  "e9b6dd68fd20": {
   "en": "The typeface is © 2024 Deovandski Skibinski Junior. Non-commercial use is free with attribution. Commercial use needs approval and a fee, kept small for artists and creators to support the community; ask on <a href=\"https://www.linkedin.com/in/deovandski/\">LinkedIn</a> or email <a href=\"mailto:Deovandski@outlook.com\">Deovandski@outlook.com</a>. It may not be altered without permission. See the <a href=\"https://github.com/Deovandski/vraki-windows/blob/main/site/fonts/LICENSE.md\">font license</a>. This site uses an unaltered copy to show Vraki text.",

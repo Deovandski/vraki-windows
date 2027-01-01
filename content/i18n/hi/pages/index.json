@@ -35,6 +35,10 @@
   "en": "Your Language and Text size choices are saved in this browser only, so the site remembers them next time. They never leave your device.",
   "t": "आपकी भाषा और टेक्स्ट के आकार की पसंद सिर्फ़ इसी ब्राउज़र में सेव होती है, ताकि साइट अगली बार उसे याद रखे। यह कभी आपके डिवाइस से बाहर नहीं जाती।"
  },
+ "0d9ab6e29e96": {
+  "en": "May 2017.",
+  "t": "मई 2017।"
+ },
  "0efb2d6b3410": {
   "en": "Chars Shift Configuration",
   "t": "अक्षर खिसकाने की सेटिंग"
@@ -135,6 +139,10 @@
   "en": "Try the 2017 converter",
   "t": "2017 का कन्वर्टर आज़माएँ"
  },
+ "41194e5bb5c7": {
+  "en": "MIT-licensed. The repository keeps the 2017 app intact.",
+  "t": "MIT लाइसेंस। रिपॉज़िटरी 2017 के ऐप को ज्यों का त्यों रखती है।"
+ },
  "41e10583cc30": {
   "en": "<a href=\"https://github.com/Deovandski/HusbandOutWorld/tree/main/Legacy/Behind%20The%20Scenes/Logo%20and%20Font\">Deovandski/HusbandOutWorld › Logo and Font</a>: <code>VrakiHusbandOutWorldSeries-Rg</code> as <code>.otf</code>, <code>.ttf</code> and <code>.woff2</code>, plus the reference sheet.",
   "t": "<a href=\"https://github.com/Deovandski/HusbandOutWorld/tree/main/Legacy/Behind%20The%20Scenes/Logo%20and%20Font\">Deovandski/HusbandOutWorld › Logo and Font</a>: <code>VrakiHusbandOutWorldSeries-Rg</code>, <code>.otf</code>, <code>.ttf</code> और <code>.woff2</code> के रूप में, साथ में संदर्भ शीट।"
@@ -151,9 +159,9 @@
   "en": "Output",
   "t": "आउटपुट"
  },
- "509a0c11c170": {
-  "en": "To open the 2017 project you need Visual Studio with the Universal Windows Platform workload; see <a href=\"https://github.com/Deovandski/vraki-windows/blob/main/legacy/README.md\">legacy/README.md</a>. Downloads of the source are on the <a href=\"https://github.com/Deovandski/vraki-windows/releases/latest\">releases page</a>.",
-  "t": "2017 का प्रोजेक्ट खोलने के लिए आपको Universal Windows Platform वर्कलोड वाला Visual Studio चाहिए; <a href=\"https://github.com/Deovandski/vraki-windows/blob/main/legacy/README.md\">legacy/README.md</a> देखें। सोर्स डाउनलोड <a href=\"https://github.com/Deovandski/vraki-windows/releases/latest\">रिलीज़ पेज</a> पर हैं।"
+ "5692d96eca3b": {
+  "en": "To open the 2017 project you need Visual Studio with the Universal Windows Platform workload; see <a href=\"https://github.com/Deovandski/vraki-windows/blob/main/legacy/README.md\">legacy/README.md</a>.",
+  "t": "2017 का प्रोजेक्ट खोलने के लिए आपको Universal Windows Platform वर्कलोड वाला Visual Studio चाहिए; <a href=\"https://github.com/Deovandski/vraki-windows/blob/main/legacy/README.md\">legacy/README.md</a> देखें।"
  },
  "5c5e4fddede4": {
   "en": "Switch direction. Currently converting text to Vraki.",
@@ -170,6 +178,10 @@
  "67035439a32a": {
   "en": "The Vraki alphabet, upper case",
   "t": "व्राकी वर्णमाला, बड़े अक्षर"
+ },
+ "678b52c438e3": {
+  "en": "Since then, Vraki has become the writing system of the #HusbandOutWorld series, written <strong>1:1 with English</strong>: one Vraki glyph per English letter, instead of the 2017 app's reversing and shifting.",
+  "t": "तब से व्राकी #HusbandOutWorld सीरीज़ की लेखन प्रणाली बन गई है, जो <strong>अंग्रेज़ी के साथ 1:1</strong> लिखी जाती है: हर अंग्रेज़ी अक्षर के लिए एक व्राकी ग्लिफ़, 2017 के ऐप की तरह उलटने और खिसकाने के बजाय।"
  },
  "6882ba4c8aa6": {
   "en": "Fixed issues #2 and #3. The version on the Store today.",
@@ -263,10 +275,6 @@
   "en": "Vraki is English with a different skin: same alphabet, same order, same words. Type in English and it's written in Vraki.",
   "t": "व्राकी एक अलग रूप में अंग्रेज़ी ही है: वही वर्णमाला, वही क्रम, वही शब्द। अंग्रेज़ी में टाइप करें और वह व्राकी में लिखी जाती है।"
  },
- "a6b8067f62d4": {
-  "en": "Since then, Vraki has become the writing system of the #HusbandOutWorld series, written <strong>1:1 with English</strong>: one Vraki glyph per English letter, instead of the 2017 app's reversing and shifting. A modern version built around that idea is the next step for this repository.",
-  "t": "तब से व्राकी #HusbandOutWorld सीरीज़ की लेखन प्रणाली बन गई है, जो <strong>अंग्रेज़ी के साथ 1:1</strong> लिखी जाती है: हर अंग्रेज़ी अक्षर के लिए एक व्राकी ग्लिफ़, 2017 के ऐप की तरह उलटने और खिसकाने के बजाय। इसी विचार पर बना एक आधुनिक संस्करण इस रिपॉज़िटरी का अगला कदम है।"
- },
  "a6cb354b5f2a": {
   "en": "Vraki Language, a 2017 Windows app that turns English into Vraki, the writing behind the #HusbandOutWorld series. Resurrected for historical purposes, with the Vraki typeface and a working 2017 converter in your browser.",
   "t": "Vraki Language, 2017 का एक Windows ऐप जो अंग्रेज़ी को व्राकी में बदलता है, वह लिपि जो #HusbandOutWorld सीरीज़ के पीछे है। ऐतिहासिक रिकॉर्ड के लिए फिर से जीवित किया गया, व्राकी टाइपफ़ेस और आपके ब्राउज़र में चलने वाले 2017 के कन्वर्टर के साथ।"
@@ -326,10 +334,6 @@
  "bcf7b1111733": {
   "en": "Opens on Paulin 14th, 1039 A.G. (After Ganyrami, the Vraki calendar's count from the year Ganyrami fell), when Harry is summoned out of our world into the world of Vraki, in the Prosperity Treaty era, the long peace that followed the overthrow of the old kingdoms.",
   "t": "कहानी पॉलिन 14, 1039 A.G. (गैनीरामी के बाद, यानी व्राकी कैलेंडर की गिनती उस साल से जब गैनीरामी का पतन हुआ) को शुरू होती है, जब हैरी को हमारी दुनिया से व्राकी की दुनिया में बुलाया जाता है, समृद्धि संधि के युग में, यानी पुराने राज्यों के तख़्तापलट के बाद आई लंबी शांति के दौर में।"
- },
- "bd1c365d9b88": {
-  "en": "May 2017. Its sideload package is the only build that survived; it's attached to the <a href=\"https://github.com/Deovandski/vraki-windows/releases\">GitHub release</a> for the record (its certificate expired in 2018, so install from the Store).",
-  "t": "मई 2017। इसका साइडलोड पैकेज ही अकेला बिल्ड है जो बचा रहा; इसे रिकॉर्ड के लिए <a href=\"https://github.com/Deovandski/vraki-windows/releases\">GitHub रिलीज़</a> से जोड़ा गया है (इसका सर्टिफ़िकेट 2018 में समाप्त हो गया, इसलिए Store से इंस्टॉल करें)।"
  },
  "bd1cf21678f6": {
   "en": "Installed! Open it from your home screen or app list.",
@@ -438,10 +442,6 @@
  "e47983e40a6b": {
   "en": "Conversion type",
   "t": "कन्वर्ज़न प्रकार"
- },
- "e8083ad0cf19": {
-  "en": "MIT-licensed. The repository keeps the 2017 app intact and leaves room for the modern one.",
-  "t": "MIT लाइसेंस। रिपॉज़िटरी 2017 के ऐप को ज्यों का त्यों रखती है और आधुनिक ऐप के लिए जगह छोड़ती है।"
  },
  "e9b6dd68fd20": {
   "en": "The typeface is © 2024 Deovandski Skibinski Junior. Non-commercial use is free with attribution. Commercial use needs approval and a fee, kept small for artists and creators to support the community; ask on <a href=\"https://www.linkedin.com/in/deovandski/\">LinkedIn</a> or email <a href=\"mailto:Deovandski@outlook.com\">Deovandski@outlook.com</a>. It may not be altered without permission. See the <a href=\"https://github.com/Deovandski/vraki-windows/blob/main/site/fonts/LICENSE.md\">font license</a>. This site uses an unaltered copy to show Vraki text.",
