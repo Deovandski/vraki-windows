@@ -1,5 +1,7 @@
 # Vraki Language for Windows
 
+[![Tests](https://raw.githubusercontent.com/Deovandski/vraki-windows/badges/tests.svg)](https://github.com/Deovandski/vraki-windows/actions/workflows/ci.yml) [![Coverage](https://raw.githubusercontent.com/Deovandski/vraki-windows/badges/coverage.svg)](https://github.com/Deovandski/vraki-windows/actions/workflows/ci.yml)
+
 <p align="center">
   <img src="docs/media/VrakiHeader.png" alt="Vraki, written in the Vraki script on a dotted grid" width="620">
 </p>
@@ -125,7 +127,7 @@ The build (`node tools/i18n.mjs build`) also writes plain-text copies of the web
 
 The page's head links the Markdown files with `rel="alternate"`, and the footer links them too. The page decides what goes in: `data-llms-skip` leaves an element out (the interactive converter, the typing box), `data-llms-note` says what was there instead, and `data-llms-code` writes sample output as code. See the top of `tools/llms.mjs`, which is written to be copied into other repos as-is.
 
-**Test it:** `npm ci`, `npm run build` (the site, then `stats.json`), then `npm test` (CI runs the same) and read `_site/index.md`.
+**Test it:** `npm ci`, `npm run build` (the site, then `stats.json`), then `npm test` (CI runs the same, as `npm run test:report`, which also measures how much of the code the tests run) and read `_site/index.md`.
 
 A project site's own `robots.txt` is ignored (crawlers only read the domain root), so the sitemap has to be submitted by hand in [Google Search Console](https://search.google.com/search-console) and [Bing Webmaster Tools](https://www.bing.com/webmasters).
 
