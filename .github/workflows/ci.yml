@@ -35,12 +35,46 @@ jobs:
           npm ci
           node tools/i18n.mjs build --out _site
           node tools/i18n.mjs status | tee -a "$GITHUB_STEP_SUMMARY"
-      - name: Files for AI tools and search engines (llms.txt, index.md, sitemap)
-        run: node tools/test-llms.mjs _site
-      - name: Pages, Settings and Stats for nerds (stats.json)
-        run: |
-          node tools/stats.mjs _site
-          node tools/test-site.mjs _site
+      - name: Build facts for Stats for nerds (stats.json)
+        run: node tools/stats.mjs _site
+      # npm test, and how much of the code it runs: the converter, the files for AI tools and search engines, and the pages.
+      - name: Tests (tools/test-*)
+        run: npm run test:report
+      - name: Keep the results for the badges
+        if: ${{ !cancelled() && github.event_name == 'push' }}
+        uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
+        with:
+          name: test-results
+          path: |
+            tests.xml
+            coverage.lcov
+          retention-days: 5
+
+  # The tests and coverage badges at the top of README.md, drawn again after each merge. The only job here that may write, and
+  # only to the "badges" branch. Deovandski's own repositories share Deovandski/Repo-Badges and take its main, so it isn't pinned.
+  badges:
+    name: Badges for the README
+    needs: translations
+    if: ${{ !cancelled() && github.event_name == 'push' }}
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    permissions:
+      contents: write
+    concurrency:
+      group: badges
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+      - uses: actions/download-artifact@9000827ccba6bdab643e8b6fd33ac0654aef8333 # v8.0.2
+        with:
+          name: test-results
+      - uses: Deovandski/Repo-Badges@main
+        with:
+          tests: tests.xml
+          coverage: coverage.lcov
+          source: |
+            site/**/*.js
+            tools/*.mjs
+            !tools/test-*.mjs
 
   store-identity:
     name: Store identity guard

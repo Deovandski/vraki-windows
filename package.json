@@ -4,12 +4,13 @@
   "description": "Website tooling for Vraki Language: the translation build (tools/i18n.mjs) and the converter test.",
   "license": "MIT",
   "engines": {
-    "node": ">=20"
+    "node": ">=22"
   },
   "scripts": {
     "build": "node tools/i18n.mjs build --out _site && node tools/stats.mjs _site",
     "i18n:status": "node tools/i18n.mjs status",
-    "test": "node tools/test-vraki-2017.js && node tools/test-llms.mjs && node tools/test-site.mjs"
+    "test": "node --test \"tools/test-*.{js,mjs}\"",
+    "test:report": "node --test --experimental-test-coverage --test-coverage-include=\"**/tools/*.mjs\" --test-coverage-include=\"**/site/**/*.js\" --test-coverage-exclude=\"**/node_modules/**\" --test-reporter=spec --test-reporter-destination=stdout --test-reporter=junit --test-reporter-destination=tests.xml --test-reporter=lcov --test-reporter-destination=coverage.lcov \"tools/test-*.{js,mjs}\""
   },
   "devDependencies": {
     "linkedom": "^0.18.15"
