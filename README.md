@@ -1,6 +1,6 @@
 # Vraki Language for Windows
 
-[![Tests](https://raw.githubusercontent.com/Deovandski/vraki-windows/badges/tests.svg)](https://github.com/Deovandski/vraki-windows/actions/workflows/ci.yml) [![Coverage](https://raw.githubusercontent.com/Deovandski/vraki-windows/badges/coverage.svg)](https://github.com/Deovandski/vraki-windows/actions/workflows/ci.yml)
+[![Group](https://raw.githubusercontent.com/Deovandski/vraki-windows/badges/group.svg)](https://github.com/Deovandski/Repo-Badges#who-uses-it) [![Tests](https://raw.githubusercontent.com/Deovandski/vraki-windows/badges/tests.svg)](https://github.com/Deovandski/vraki-windows/actions/workflows/ci.yml) [![Coverage](https://raw.githubusercontent.com/Deovandski/vraki-windows/badges/coverage.svg)](https://github.com/Deovandski/vraki-windows/actions/workflows/ci.yml)
 
 <p align="center">
   <img src="docs/media/VrakiHeader.png" alt="Vraki, written in the Vraki script on a dotted grid" width="620">
