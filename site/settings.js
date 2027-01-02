@@ -12,7 +12,8 @@
     try { localStorage.setItem(KEY, JSON.stringify(s)); } catch (e) { /* private mode: lasts for this page only */ }
   }
   function langHref(code) {
-    return (root.dataset.root || "./") + (code === "en" ? "" : code + "/") + (root.dataset.page || "") + location.hash;
+    var to = new URL((root.dataset.root || "./") + (code === "en" ? "" : encodeURIComponent(code) + "/") + (root.dataset.page || ""), location.href);
+    return location.origin + to.pathname + location.hash;  // so it can only lead to a page of this site
   }
   function goLang(code) { save({ lang: code }); location.href = langHref(code); }
 
