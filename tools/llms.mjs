@@ -71,7 +71,7 @@ export function toMarkdown(html, pageUrl) {
   const para = (s) => { const t = clean(s); if (t) out.push(t, ''); };
 
   function table(el) {
-    const rows = [...el.querySelectorAll('tr')].map((tr) => [...tr.children].map((c) => clean(inline(c)).replace(/\|/g, '\\|')));
+    const rows = [...el.querySelectorAll('tr')].map((tr) => [...tr.children].map((c) => clean(inline(c)).replace(/[\\|]/g, '\\$&')));
     if (!rows.length) return;
     const width = Math.max(...rows.map((r) => r.length));
     const line = (r) => `| ${[...r, ...Array(width - r.length).fill('')].join(' | ')} |`;

@@ -38,5 +38,5 @@ test('sitemap.xml lists the pages of this site', () => {
 test('The page and robots.txt say where these files are', () => {
   const html = read('index.html');
   assert.match(html, /<link rel="alternate" type="text\/markdown" href="llms.txt"/, 'the page links llms.txt in its head');
-  if (new URL(`${ROOT}/`).pathname === '/') assert.match(read('robots.txt'), new RegExp(`^Sitemap: ${ROOT}/sitemap\\.xml$`, 'm'), 'robots.txt names the sitemap');
+  if (new URL(`${ROOT}/`).pathname === '/') assert.ok(read('robots.txt').split('\n').includes(`Sitemap: ${ROOT}/sitemap.xml`), 'robots.txt names the sitemap');
 });
